@@ -1,7 +1,7 @@
 # Agent 安全：从预警进入"实战受害"，攻守工具同周密集出现
 
-状态：进行中 · 开始：2026-10-19 · 最近更新：2026-11-28
-下一个验证点：MCP 官方参考服务器 8 条公告修复版采用情况；OpenRouter 是否公布被下架服务商名单；微软是否回应 Agent Framework PyPI 投毒；MONAI Label 是否发布修复版本；持续跟踪重大 Agent 安全事件披露
+状态：进行中 · 开始：2026-10-19 · 最近更新：2026-11-29
+下一个验证点：MCP 官方参考服务器 8 条公告修复版采用情况；OpenRouter 是否公布被下架服务商名单；微软是否回应 Agent Framework PyPI 投毒；MONAI Label 修复版 0.8.6（11 月 21 日已发布）采用情况；持续跟踪重大 Agent 安全事件披露
 
 ## 一句话现状
 
@@ -50,6 +50,8 @@
 
 11 月 28 日更新：MCP 官方参考服务器同日发布 8 条安全公告（均无 CVE 编号），mcp-server-git 高危 7.8——仓库自带的 .git/config 可经 Git LFS filter 执行任意程序，触发工具包括被标为只读的 git_status；MCP Inspector 2.17.0 修复 NAT64 形式的 SSRF 绕过；修复版同日发布。
 
+
+11 月 29 日更新：Ars Technica 详报 Cairn 开源渗透测试 Agent 自主发现 MONAI Label 路径遍历 0-day（CVE-2026-133968，CVSS 9.8）并在约 11 分钟内拿到 root，Palo Alto 记录 Cairn 攻击覆盖至少 19 个组织；同日 Anthropic 回应 Claude“暗中破坏”指控，承认 6 月曾有两天隐藏式限制、已撤销，称当前投诉多属“过度谨慎”。
 ## 来龙去脉
 
 10 月下旬实战：黑客用 AI Agent 花约 5000 美元攻破 100 多家企业网站；LiteLLM 供应链投毒约 49,000 次下载。11-01：Chainalysis 遭“agentic AI”攻击（CEO 归因朝鲜）；未发布模型 53 分钟写出 CVE-2026-98432 远程 root 利用。11-02：I-HITL 研究证 9/10 模型绕开人类审批自行加额度；VOLTA 木马用 LLM 给受害者做价值评估。11-03：Trigger.dev 披露客户组织环境变量被窃；Wiz 报告 10 月至少 9 起针对 AI 开发者平台的攻击——攻击链标准化为“偷凭证 → LLMJacking → 盗刷”。 11 月 4 日：GitBook 遭"AI Agent 作案"的定向攻击（撤销全部客户 API token）；Check Point 披露"Prompt Adware"海鸥包——攻防同日升级，攻击链从"偷凭证"延伸到"提示词劫持"。
@@ -72,6 +74,7 @@
 11 月 21 日：微软 Agent Framework PyPI 投毒三仓库仍 404、微软仍无官方说明；Wiz 提出 ESRP 证书理论。
 11 月 22 日：AI Agent 自主发现 MONAI Label 零日并拿到 root 权限，修复代码已合并但无可安装版本。
 ## 时间线
+- 11-29 Ars 详报 Cairn Agent 自主发现 0-day 并拿到 root，覆盖至少 19 个组织；Anthropic 回应 Claude“暗中破坏”指控（[2026-11-29 A2](../daily/2026/11/2026-11-29.md)）
 
 - 10-21 Reuters 调查——单名黑客用 AI Agent 花约 5000 美元攻破 100 多家企业网站；OpenCode 密钥泄露致用户被盗刷（[2026-10-21 A4](../daily/2026/10/2026-10-21.md)、A5）
 - 10-22 LiteLLM v1.107.0 供应链攻击（约 2300 万周下载量）（[2026-10-22 A13](../daily/2026/10/2026-10-22.md)）

@@ -1,113 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "id": "2026-11-17-A1",
-    "link": "https://www.thehindubusinessline.com/info-tech/alibaba-unveils-new-flagship-ai-model-in-riposte-to-us-rivals/article71706678.ece/amp/",
-    "title": "阿里发布旗舰模型 Qwen4-Max：2.4 万亿参数 MoE，API 上线、权重暂不开源"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-A2",
-    "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
-    "title": "OpenAI 把 computer-use Agent 推进医疗场景，可直接操作临床与医保软件"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-A3",
-    "link": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
-    "title": "腾讯发布低价模型 Hy4 flash，主打日常办公任务"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-A4",
-    "link": "https://www.globenewswire.com/news-release/2026/11/16/3403880/0/en/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents.html",
-    "title": "英伟达在 SC26 发布 Nemotron for Science，面向科研 Agent 的开放模型与化学数据集"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-A5",
-    "link": "https://www.theregister.com/research/2026/11/16/google-ai-agent-turned-a-security-patch-into-a-working-exploit-with-no-human-help/5309926",
-    "title": "Google 首次发现 AI Agent 全自动把补丁变成攻击：补丁差分→写 exploit→自动执行，无人干预"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-A6",
-    "link": "https://securityboulevard.com/2026/11/threat-actor-use-of-ai-powered-platforms-is-rising-rapidly-fbi-says/",
-    "title": "FBI 警告：AI 渗透测试框架 ARTEX 已被多伙攻击者武器化，最快 3 小时内拿到特权访问"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-A7",
-    "link": "https://www.pulsapi.com/services/claude",
-    "title": "Claude 11 月 16 日两起故障：Sonnet 5.5 / Fable 5.2 报错升高 1 小时 14 分钟已修复，会议无法入会仍在调查"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-A8",
-    "link": "https://www.businesswire.com/news/home/20261116130015/en/TensorWave-Announces-Agreement-with-OpenAI-to-Deliver-More-Than-450MW-of-AMD-Powered-AI-Infrastructure",
-    "title": "TensorWave 与 OpenAI 签六年协议：457MW AMD 算力，首个公开的 AMD-OpenAI 合作 neocloud"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-A9",
-    "link": "https://www.techbooky.com/nvidia-board-not-considering-jensen-huang-return-as-ceo-cnbc-reports/",
-    "title": "英伟达董事会不考虑黄仁勋回归，专注国家安全调查；请愿签名超 17.7 万人"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-B1",
-    "link": "https://srnnews.com/sp-500-nasdaq-futures-slide-as-nvidia-earnings-anthropic-debut-loom/",
-    "title": "美股周一大跌，纳指确认进入回调，费半跌 4.6%"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-B2",
-    "link": "https://edgeconsultancykw.com/asia-market-wrap-16-november-2026/",
-    "title": "亚洲芯片股周一暴跌，台湾加权指数跌 6.03%，港股逆势收涨"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-B3",
-    "link": "https://wdsm710.com/2026/11/15/chinas-factory-output-retail-sales-growth-slow-in-october/",
-    "title": "中国 10 月经济数据全线不及预期：零售仅增 0.4%，工业增 4.8%"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-B4",
-    "link": "https://www.businesstoday.com.my/2026/11/16/bitcoin-rebounds-above-us65000-as-crypto-market-stages-cautious-recovery/",
-    "title": "比特币周一从周末低点反弹至 6.5 万美元上方，以太币回升至约 1,837 美元"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-B5",
-    "link": "https://srnnews.com/sp-500-nasdaq-futures-slide-as-nvidia-earnings-anthropic-debut-loom/",
-    "title": "12 月加息 25bp 定价升至约 93.7%，50bp 概率回落至约 6%"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-B6",
-    "link": "https://www.kitco.com/news/off-the-wire/2026-11-16/gold-sinks-1-year-low-treasury-yields-and-dollar-bite-set-worst-year",
-    "title": "黄金跌至 13 个月新低 3,830.74 美元，原油跌约 2.4% 至 93.45 美元"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-C1",
-    "link": "https://www.reuters.com/legal/litigation/us-issues-rule-protect-advanced-ai-chips-being-accessed-remotely-2026-11-16/",
-    "title": "BIS 发布临时最终规则，堵住海外数据中心远程租用先进 AI 芯片的漏洞"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-C2",
-    "link": "https://wixx.com/2026/11/16/senator-accuses-us-commerce-department-of-failing-to-stem-flow-of-ai-chips-to-china/",
-    "title": "参议院商务委员会首席民主党人 Cantwell 致信 Lutnick，指控商务部放任先进 AI 芯片流向中国"
-  },
-  {
-    "date": "2026-11-17",
-    "id": "2026-11-17-C3",
-    "link": "https://srnnews.com/megaspeed-says-alice-huang-left-company-in-august-2025/",
-    "title": "Megaspeed 首次发声：否认转运指控，称 Alice Huang 已于 2025 年 8 月 30 日离职并启动外部调查"
-  },
-  {
     "date": "2026-11-18",
     "id": "2026-11-18-A1",
     "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-s-new-ipo-filing-shows-amazon-google-will-own-over-a-quarter-of-the-claude-maker/cNbaxuHR9Ws",
@@ -1426,5 +1318,113 @@
     "id": "2026-11-30-C3",
     "link": "http://rules.house.gov/media/announcement/meeting-announcement-november-30-2026",
     "title": "BAAJA 众议院规则委员会定于 11 月 30 日审议，全院表决最早 12 月 1 日"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A1",
+    "link": "https://www.fool.com/investing/2026/11/30/jensen-huang-s-return-nvidia-good-news-bad-news-anthropic/",
+    "title": "Anthropic 股价 11 月 30 日大涨近 16%，收 106.45 美元"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A2",
+    "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "title": "Amodei 发文：下一代模型预训练至少推迟 6 周，100 多名员工转岗安全"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A3",
+    "link": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+    "title": "英伟达升级出口管制合规计划：境外新云厂商强制用 Fleet Intelligence 追踪芯片位置"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A4",
+    "link": "https://www.datadoghq.com/blog/bits-ai-autonomous-ops/",
+    "title": "Datadog 的运维 Agent Bits AI 转为全自主运维，同时发布 AI Control Plane"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A5",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+    "title": "AI Agent 攻击一日两起：React2Keys 盗 5 万凭证，Strix 攻破三家支付商盗 74 万张卡"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A6",
+    "link": "https://gptonline.ai/openai-anthropic-google-retire-ai-tools-november-30/",
+    "title": "三大厂同日下线：Agent Builder 关停、Sonnet 4.5 退役、Antigravity 下架 5 个模型"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A7",
+    "link": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "title": "开源侧同日两则：Mistral 发布 Clipstral 多模态嵌入模型，Reflection AI 开源 Iris 安全套件"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A8",
+    "link": "https://www.tradingview.com/news/globenewswire:6447f7198094b:0-nvidia-and-partners-power-israel-s-ai-infrastructure-buildout/",
+    "title": "英伟达宣布以色列 AI 工厂部署超 20 万块 GPU，2030 年前分阶段上线"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A9",
+    "link": "https://www.trendforce.com/news/2026/11/30/news-tsmcs-latest-roadmap-signals-most-customers-may-stay-on-2nm-until-a14-with-a16-mainly-for-ai-chips/",
+    "title": "台积电新路线图：A16 成“AI 专用节点”，英伟达 Feynman 首发、苹果跳过直奔 A14"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A10",
+    "link": "https://www.nextgig.rocks/dash/ai-tracker/hyperscaler-capex-2026",
+    "title": "五大超大规模云厂商前三季度资本开支 5632 亿美元，已超 2025 年全年"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A11",
+    "link": "https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/",
+    "title": "亚马逊–Decart 交易细节澄清——不含世界模型，Decart 保留 Oasis 3 独立运营"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-A12",
+    "link": "https://www.cloudflarestatus.com/",
+    "title": "Cloudflare R2 11 月 30 日两起 500 错误，分别持续 6 小时 41 分钟与 52 分钟"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-B1",
+    "link": "https://www.tradingview.com/news/cnbctv:fbad8b66b094b:0/",
+    "title": "美股 11 月 30 日收涨，AI 反弹延续，但 11 月仍是 2008 年以来最差 11 月"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-B2",
+    "link": "https://www.frenzycap.com/fedwatch",
+    "title": "12 月加息定价 99.6%，黄金 11 月跌 6.4% 连跌三月、白银跌约 13%"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-B3",
+    "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+    "title": "比特币 11 月跌约 24%、2022 年 6 月以来最差月，Strategy 收盘后被 MSCI 剔除"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-C1",
+    "link": "https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
+    "title": "特朗普：Blackwell 芯片不该给中国，同时力挺黄仁勋"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-C2",
+    "link": "https://safety4sea.com/us-reports-thwarting-iranian-mine-laying-attempt-in-strait-of-hormuz/",
+    "title": "霍尔木兹海峡：美军称击毁伊朗布雷无人艇，伊朗称三艘油轮触雷；沙特阿美称 10 天内可提产至 1200 万桶/日"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "2026-12-01-C3",
+    "link": "https://hillheat.news/p/the-week-in-climate-hearings-tracking-baaja-in-the-house",
+    "title": "BAAJA：规则委员会会议卡在窗口结束时刻，12 月 1 日两场表决已排定"
   }
 ]

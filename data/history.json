@@ -1,113 +1,5 @@
 [
   {
-    "date": "2026-11-18",
-    "id": "2026-11-18-A1",
-    "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-s-new-ipo-filing-shows-amazon-google-will-own-over-a-quarter-of-the-claude-maker/cNbaxuHR9Ws",
-    "title": "Anthropic IPO：第三版 S-1 获批上市、订单簿关闭，彭博称预计定价在区间顶或之上；算力承诺约 9009 亿美元"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-A2",
-    "link": "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531",
-    "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol，旗舰降价 20%"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-A3",
-    "link": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
-    "title": "微软 Ignite：Copilot 变身「工作操作系统」，自研 MAI Code 2 进 GitHub Copilot"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-A4",
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-    "title": "Google Gemini Tasks 向 6 国免费开放，可代打电话、订约、付款"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-A5",
-    "link": "https://techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo/",
-    "title": "黄仁勋首次公开表态愿回归，董事会同日设出口管制监督委员会"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-A6",
-    "link": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
-    "title": "Isomorphic Labs 完成 50 亿美元 C 轮，AI 制药史上最大单轮融资"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-A7",
-    "link": "https://www.unite.ai/amd-closes-taalas-deal-to-add-model-specific-ai-inference-chips/",
-    "title": "AMD 完成 29 亿美元收购 Taalas，两天内连收两家 AI 公司"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-A8",
-    "link": "https://trendandticker.com/news/markets/semiconductors/2026-11-17/nvidia-nvda-13f-cuts-intel-stake-spacex-largest-holding",
-    "title": "英伟达 13F 减持英特尔 25%，SpaceX 跃升为最大披露持仓"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-A9",
-    "link": "https://www.ajupress.com/view/20261117103521486",
-    "title": "三星与 SK 海力士存储产线 1–9 月满负荷运转，三星内存均价同比涨 270%"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-A10",
-    "link": "https://blogs.nvidia.com/blog/ian-buck-sc26/?preview_id=100058",
-    "title": "英伟达发布 Rubin HPC GPU，华硕四季度放量出货 Vera Rubin NVL72"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-B1",
-    "link": "https://www.kitco.com/news/off-the-wire/2026-11-17/wall-st-falls-nvidia-earnings-key-ai-test-huang-says-open-return",
-    "title": "美股周二盘中续跌，纳指创七个月盘中低点，尾盘跌幅收窄"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-B2",
-    "link": "https://hkbusinesswire.com/tech-fears-continue-to-chip-away-at-regional-markets/",
-    "title": "亚洲周二普跌，韩国 KOSPI 跌破 5000 点、台股再跌 2.31%"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-B3",
-    "link": "https://www.census.gov/retail/marts/www/marts_current.pdf?os",
-    "title": "美国 10 月零售销售仅增 0.2%，进口价格涨 1.1%"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-B4",
-    "link": "https://www.investopedia.com/5-things-to-know-stock-market-november-17-2026-12260055",
-    "title": "12 月加息 25bp 定价升至约 95%，50bp 概率大幅回落"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-B5",
-    "link": "https://www.coindesk.com/markets/2026/11/17/bitcoin-remains-penned-in-near-usd64-000-even-as-etf-outflow-streak-ends",
-    "title": "比特币 6.5 万美元下方受阻、ETF 结束七连流出；黄金小幅反弹、布伦特 92–93 美元拉锯"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-C1",
-    "link": "https://www.reuters.com/world/china/china-says-it-will-take-countermeasures-if-us-imposes-new-chip-curbs-2026-11-17/",
-    "title": "BIS 新规发布后各方回应：中国商务部威胁反制，新加坡寻求「可信准入」"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-C2",
-    "link": "https://www.devdiscourse.com/article/international/4007946-us-releases-details-ofmegaspeed-probe-says-investigation-began-in-2024?amp",
-    "title": "美商务部与司法部确认 Megaspeed 调查始于 2024 年，英伟达未被指控违规"
-  },
-  {
-    "date": "2026-11-18",
-    "id": "2026-11-18-C3",
-    "link": "https://www.reuters.com/world/middle-east/crew-abandon-gas-tanker-off-hormuz-after-being-hit-by-projectile-sources-say-2026-11-17/",
-    "title": "美伊局势升级：伊朗袭击巴林美军雷达，霍尔木兹油轮二度遇袭、1 名船员失踪"
-  },
-  {
     "date": "2026-11-19",
     "id": "2026-11-19-A1",
     "link": "https://en.sedaily.com/world/2026/11/18/anthropic-ipo-price-set-to-top-range-as-big-money-piles-in",
@@ -1426,5 +1318,113 @@
     "id": "2026-12-01-C3",
     "link": "https://hillheat.news/p/the-week-in-climate-hearings-tracking-baaja-in-the-house",
     "title": "BAAJA：规则委员会会议卡在窗口结束时刻，12 月 1 日两场表决已排定"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A1",
+    "link": "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/",
+    "title": "OpenAI 融资遇阻：目标从 300 亿美元砍至 200 亿美元，IPO 推迟到 2027 年上半年"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A2",
+    "link": "https://finnhub.io/?q=%22ANT%22",
+    "title": "Anthropic 盘中突破首日开盘价，收 110.76 美元"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A3",
+    "link": "https://securityaffairs.com/204448/ai/anthropic-claude-discovers-new-weaknesses-in-lattice-cryptography.html",
+    "title": "Anthropic 澄清：Claude 发现的格密码理论弱点不威胁现有加密标准"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A4",
+    "link": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+    "title": "亚马逊发布首个自研开源权重模型 Ergo，主打 Agent 编码与多步任务"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A5",
+    "link": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "title": "英伟达 GTC 预告 Nemotron 4 开源模型家族，CodonFM 5B 即刻发布"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A6",
+    "link": "https://developers.openai.com/api/docs/deprecations.md",
+    "title": "12 月 1 日模型换代日：Gemini 2.5 改道、Carbon/Argon 价格翻倍，OpenAI 三款图像模型下线"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A7",
+    "link": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+    "title": "AWS 推出 Agent 治理组合拳：Greenlight 预览、Context 正式可用、IAM for Agents、Bedrock Gateway"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A8",
+    "link": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+    "title": "OECD 发布《AI 对就业的影响》：AI 尚未成为裁员主因，冲击集中在新人与低技能岗位"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A9",
+    "link": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+    "title": "英伟达 GTC 华盛顿：与供应链伙伴计划在美生产至多 5000 亿美元先进计算基础设施"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A10",
+    "link": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+    "title": "TrendForce：Q3 全球 DRAM 行业营收 1926 亿美元，环比大涨 24.5%"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A11",
+    "link": "https://www.reuters.com/legal/transactional/nvidia-cfo-says-everything-is-intact-ceo-huang-denies-sharing-secrets-2026-12-01/",
+    "title": "穆迪：五大超大规模云商加 CoreWeave 2027 年资本开支将超 1 万亿美元，英伟达 CFO 回应“一切完好”"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-A12",
+    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "title": "谷歌改弦更张：搜索历史可保留，同时单独退出 AI 训练"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-B1",
+    "link": "https://www.moneysense.ca/news/canada-stock-index-tsx-us-market-dec-1-2026/",
+    "title": "美股 12 月开门红，AI 股延续反弹，三大指数齐涨"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-B2",
+    "link": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
+    "title": "美国 11 月 ISM 制造业 PMI 55.4，10 月 JOLTS 职位空缺 773.9 万，双双超预期"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-B3",
+    "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+    "title": "比特币重回 6 万美元，Anthropic 加密论文虚惊一场"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-C1",
+    "link": "https://clerk.house.gov/Votes/2026331",
+    "title": "BAAJA 众议院程序表决 213–210 通过，最终表决迫近"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-C2",
+    "link": "https://www.reuters.com/legal/transactional/nvidia-cfo-says-everything-is-intact-ceo-huang-denies-sharing-secrets-2026-12-01/",
+    "title": "黄仁勋 12 月 1 日接受众议院闭门访谈，否认向疑似间谍泄密；Mast 公开质疑其是否应继续任 CEO"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "2026-12-02-C3",
+    "link": "https://www.reuters.com/legal/transactional/nvidia-cfo-says-everything-is-intact-ceo-huang-denies-sharing-secrets-2026-12-01/",
+    "title": "NYT 与路透 12 月 1 日同日发难：英伟达内部拉黑 Megaspeed 后仍有 8 亿多美元设备流入，相关合同总额 133 亿美元"
   }
 ]

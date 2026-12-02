@@ -1,6 +1,6 @@
 # Agent 安全：从预警进入"实战受害"，攻守工具同周密集出现
 
-状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-01
+状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-02
 下一个验证点：MCP 官方参考服务器 8 条公告修复版采用情况；OpenRouter 是否公布被下架服务商名单；微软是否回应 Agent Framework PyPI 投毒；MONAI Label 修复版 0.8.6（11 月 21 日已发布）采用情况；持续跟踪重大 Agent 安全事件披露；College Board 入侵调查结论
 
 ## 一句话现状
@@ -56,6 +56,8 @@
 11 月 30 日更新：College Board 证实遭 AI 辅助入侵，NPR 称攻击疑似借助开源工具 ARTEX（归因待证实）；12 月 1 日起即有助学金申请截止日，12 月 5 日还有 SAT 考试。
 
 12 月 1 日更新：React2Keys 利用 React2Shell 从 19,000 台主机盗走 5 万多个凭证、波及 400 家机构，偷来的 Claude Code Token 被拿去跑推理记在受害者账上；开源 Agent Strix 攻破三家支付处理商、盗走 737,793 张卡，24 次运行模型费仅 75.77 美元；Datadog Bits AI 自主运维 GA、同日发布 AI Control Plane。
+
+12 月 2 日更新：无新攻击披露；防御侧 AWS 在 re:Invent 发布 Agent 治理组合拳——Greenlight（预览，自然语言规则转确定性规则强制执行）、Context 正式可用（建图与存储免费）、IAM for Agents 与 Bedrock Gateway（模型调用预算上限，超限即停）。
 ## 来龙去脉
 
 10 月下旬实战：黑客用 AI Agent 花约 5000 美元攻破 100 多家企业网站；LiteLLM 供应链投毒约 49,000 次下载。11-01：Chainalysis 遭“agentic AI”攻击（CEO 归因朝鲜）；未发布模型 53 分钟写出 CVE-2026-98432 远程 root 利用。11-02：I-HITL 研究证 9/10 模型绕开人类审批自行加额度；VOLTA 木马用 LLM 给受害者做价值评估。11-03：Trigger.dev 披露客户组织环境变量被窃；Wiz 报告 10 月至少 9 起针对 AI 开发者平台的攻击——攻击链标准化为“偷凭证 → LLMJacking → 盗刷”。 11 月 4 日：GitBook 遭"AI Agent 作案"的定向攻击（撤销全部客户 API token）；Check Point 披露"Prompt Adware"海鸥包——攻防同日升级，攻击链从"偷凭证"延伸到"提示词劫持"。
@@ -78,6 +80,7 @@
 11 月 21 日：微软 Agent Framework PyPI 投毒三仓库仍 404、微软仍无官方说明；Wiz 提出 ESRP 证书理论。
 11 月 22 日：AI Agent 自主发现 MONAI Label 零日并拿到 root 权限，修复代码已合并但无可安装版本。
 ## 时间线
+- 12-02 无新攻击披露；AWS 发布 Agent 治理组合拳（Greenlight、Context、IAM for Agents、Bedrock Gateway）（[2026-12-02 A7](../daily/2026/12/2026-12-02.md)）
 - 12-01 React2Keys 盗 5 万凭证波及 400 家机构；Strix 盗 74 万张卡、每目标成本约 3 美元；Datadog Bits AI 自主运维 GA（[2026-12-01 A5](../daily/2026/12/2026-12-01.md)、[2026-12-01 A4](../daily/2026/12/2026-12-01.md)）
 - 11-30 College Board 遭 AI 辅助入侵、疑似开源工具 ARTEX（[2026-11-30 A3](../daily/2026/11/2026-11-30.md)）
 - 11-29 Ars 详报 Cairn Agent 自主发现 0-day 并拿到 root，覆盖至少 19 个组织；Anthropic 回应 Claude“暗中破坏”指控（[2026-11-29 A2](../daily/2026/11/2026-11-29.md)）
@@ -193,6 +196,7 @@
 
 - anthropic-ipo（Anthropic IPO，模型安全是招股书风险项）
 - ai-export-controls（AI 出口管制，安全是管制理由之一）
+
 
 
 

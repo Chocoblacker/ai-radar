@@ -242,7 +242,7 @@
       "HBM4 出货是否继续不及预期"
     ],
     "outcome": null,
-    "probability": 0.8,
+    "probability": 0.85,
     "resolution_criteria": "TrendForce / DRAMeXchange 公布的 Q4 合约价数据",
     "resolved_date": null,
     "review": null,
@@ -274,6 +274,11 @@
         "date": "2026-12-01",
         "probability": 0.8,
         "reason": "台积电 A16 成 AI 专用节点、云厂商资本开支未见放缓，供给紧张未缓解；Q4 合约价数据尚未公布（2026-12-01-A9、A10）"
+      },
+      {
+        "date": "2026-12-02",
+        "probability": 0.85,
+        "reason": "TrendForce 将 Q4 传统 DRAM 合约价预测定在 10-15%"
       }
     ]
   },
@@ -857,7 +862,7 @@
       "感恩节后首周程序表决受阻"
     ],
     "outcome": null,
-    "probability": 0.6,
+    "probability": 0.65,
     "resolution_criteria": "众议院官网表决记录",
     "resolved_date": null,
     "review": null,
@@ -874,6 +879,11 @@
         "date": "2026-12-01",
         "probability": 0.6,
         "reason": "BAAJA 12 月 1 日两场表决已排定（规则 13:30、终稿 16:00），规则表决悬念仍在（2026-12-01-C3）"
+      },
+      {
+        "date": "2026-12-02",
+        "probability": 0.65,
+        "reason": "众议院程序表决 213-210 通过，最终表决在即"
       }
     ]
   },

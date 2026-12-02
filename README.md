@@ -13,13 +13,13 @@
 日报是地基，在此之上持续沉淀故事线、概念卡和预判，目标是看懂事情怎么演变，并尽量提前判断接下来会发生什么。
 
 ## 最新 7 天
+- [2026-12-02（周三）](daily/2026/12/2026-12-02.md) —— OpenAI 融资砍至 200 亿美元、IPO 推迟；BAAJA 程序表决通过；黄仁勋闭门访谈否认泄密
 - [2026-12-01（周二）](daily/2026/12/2026-12-01.md) —— Anthropic 大涨近 16% 收 106.45 美元、Amodei 推迟下一代预训练；英伟达升级出口管制合规；AI Agent 攻击一日两起
 - [2026-11-30（周一）](daily/2026/11/2026-11-30.md) —— OPEC+ 推迟 2027 年配额；白宫称证实芯片流入中国就收紧管制；黑五 AI Agent 购物创纪录
 - [2026-11-29（周日）](daily/2026/11/2026-11-29.md) —— 胡塞导弹首指利雅得；Blackwell 机架现身上海；比特币跌破 6 万美元
 - [2026-11-28（周六）](daily/2026/11/2026-11-28.md) —— 美股半日大涨、纳指年内转正至 +3.8%；A 股创两年多最大单日涨幅；301 关税进入各国博弈
 - [2026-11-27（周五）](daily/2026/11/2026-11-27.md) —— 英伟达停运东南亚四国 AI 服务器；韩国加息至 3.25%、美联储 12 月加息定价约 98%；感恩节亚欧股市普涨
 - [2026-11-26（周四）](daily/2026/11/2026-11-26.md) —— USTR 301 调查结果正式公布，中国封顶 20%；PCE 3.8%/GDP 4.3% 超预期，美股盘中巨震；芯片股继续暴跌
-- [2026-11-25（周三）](daily/2026/11/2026-11-25.md) —— Anthropic 上市一周即破发，收 82.79 美元；美股周二冲高回落；美国拟对中国等 16 国加征新关税
 
 
 
@@ -28,14 +28,14 @@
 
 ## 🔥 活跃故事线
 
-- [AI 融资潮](threads/ai-funding-wave.md) — Anthropic 再涨 15.86% 至 106.45 美元、较发行价高约 28%；Decart 交易澄清不含世界模型；12 月 15 日约 3 亿股解锁
-- [美联储利率路径](threads/fed-rate-path.md) — 12 月加息定价 99.6%；黄金 11 月跌 6.4% 连跌三月；12 月 4 日非农、12 月 8–9 日 FOMC
-- [中东局势与油价](threads/middle-east-oil.md) — 美军击毁伊朗布雷无人艇、伊朗称三油轮触雷（未证实）；沙特阿美称 10 天内可提产至 1200 万桶/日；布伦特约 88–97 美元
-- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — 台积电 A16 成 AI 专用节点、英伟达 Feynman 据报首发；五大云厂商前三季度资本开支 5632 亿美元；Q4 DRAM 合约价涨 ≥10% 预判维持 80%
-- [Agent 安全](threads/agent-security.md) — React2Keys 盗 5 万凭证、Strix 盗 74 万张卡；Datadog 自主运维 GA；College Board 入侵调查结论待出
-- [AI 出口管制](threads/ai-export-controls.md) — 英伟达升级合规、境外 neocloud 强制追踪芯片；特朗普称 Blackwell 不该给中国；BIS H200 预判结案落空
-- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — 美股 11 月 30 日收涨但 11 月仍是 2008 年以来最差 11 月；纳指年内涨幅约 4.9%；预判维持 75%
-- [数据中心监管](threads/data-center-regulation.md) — BAAJA 12 月 1 日两场表决（规则 13:30、终稿 16:00）；预判 P-2026-11-24-01 维持 60%
+- [AI 融资潮](threads/ai-funding-wave.md) — OpenAI 融资砍至 200 亿美元、IPO 推迟至 2027 年上半年；Anthropic 盘中破首日开盘价、收 110.76 美元；12 月 15 日约 3 亿股解锁
+- [美联储利率路径](threads/fed-rate-path.md) — ISM 55.4、JOLTS 773.9 万双双超预期；预测市场 12 月加息定价约 95%；12 月 4 日非农、12 月 8–9 日 FOMC
+- [中东局势与油价](threads/middle-east-oil.md) — 伊朗称第三艘油轮触雷起火；布伦特盘中涨近 3% 至 92.93 美元、后一度逼近 95 美元；空载油轮运力自 8 月底以来下降 40%
+- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — TrendForce：Q3 DRAM 营收 1926 亿美元、Q4 合约价预计涨 10–15%；Q4 DRAM 合约价涨 ≥10% 预判上调至 85%
+- [Agent 安全](threads/agent-security.md) — 无新攻击披露；AWS 发布 Agent 治理组合拳；College Board 入侵调查结论待出
+- [AI 出口管制](threads/ai-export-controls.md) — 黄仁勋闭门访谈否认泄密；NYT 与路透曝 Megaspeed 133 亿美元合同；BAAJA 程序表决 213–210 通过
+- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — 穆迪：六家云商 2027 年 capex 将超 1 万亿美元、现金流跟不上；英伟达 CFO 回应一切完好；美股 12 月开门红
+- [数据中心监管](threads/data-center-regulation.md) — BAAJA 程序表决 213–210 通过、最终表决结果待公布；预判 P-2026-11-24-01 上调至 65%
 
 [完整故事线总览 →](threads/index.md)
 
@@ -48,6 +48,7 @@
 - `monthly/YYYY-MM.md` — 每月 1 日发布的月报（最重要的 5 条故事线、预判成绩单）
 - `config/` — 规则配置：scope.md（日报结构）、knowledge.md（沉淀规则）、foresight.md（预判规则）
 - `data/` — 结构化数据：history.json（近 14 天事件索引）、threads.json（故事线）、calls.json（预判）
+
 
 
 

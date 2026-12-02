@@ -79,7 +79,7 @@
       "主席 Warsh 公开表态的措辞转向"
     ],
     "outcome": null,
-    "probability": 0.92,
+    "probability": 0.89,
     "resolution_criteria": "美联储官网 12 月 FOMC 声明",
     "resolved_date": null,
     "review": null,
@@ -186,6 +186,11 @@
         "date": "2026-12-01",
         "probability": 0.92,
         "reason": "CME 12 月加息 25bp 定价 99.6%（11 月 30 日早盘），基本持平；黄金期货 11 月跌 6.4% 连跌三月（2026-12-01-B2）"
+      },
+      {
+        "date": "2026-12-03",
+        "probability": 0.89,
+        "reason": "ADP 11 月私营就业增 7.6 万人符合预期；CME FedWatch 25bp 概率约 89%、50bp 约 11%，50bp 概率一日翻倍（2026-12-03-B2）"
       }
     ]
   },
@@ -279,6 +284,11 @@
         "date": "2026-12-02",
         "probability": 0.85,
         "reason": "TrendForce 将 Q4 传统 DRAM 合约价预测定在 10-15%"
+      },
+      {
+        "date": "2026-12-03",
+        "probability": 0.85,
+        "reason": "美光称本季度 DRAM 价格继续小幅上涨；长协延至 2031 年后，存储短缺固化为合同结构（2026-12-03-A10）"
       }
     ]
   },
@@ -706,7 +716,7 @@
       "英伟达以已辞任为由拒绝"
     ],
     "outcome": null,
-    "probability": 0.75,
+    "probability": 0.9,
     "resolution_criteria": "参议院银行委员会听证记录 / 直播显示黄仁勋出席作证",
     "resolved_date": null,
     "review": null,
@@ -748,6 +758,11 @@
         "date": "2026-12-01",
         "probability": 0.75,
         "reason": "特朗普公开力挺黄仁勋，但 12 月 3 日听证安排未变；12 月 1 日众议院闭门访谈是前哨（2026-12-01-C1）"
+      },
+      {
+        "date": "2026-12-03",
+        "probability": 0.9,
+        "reason": "听证议程与时间已确认，黄仁勋为唯一证人；12 月 1 日闭门访谈与 12 月 2 日 Teter 受访均如期进行（2026-12-03-C2）"
       }
     ]
   },
@@ -824,6 +839,11 @@
         "date": "2026-12-01",
         "probability": 0.75,
         "reason": "纳指 11 月 30 日再涨约 1%，年内涨幅约 4.9%，剩余风险是 12 月回吐（2026-12-01-B1）"
+      },
+      {
+        "date": "2026-12-03",
+        "probability": 0.75,
+        "reason": "纳指 12 月 2 日跌 0.24%，12 月开局仍在反弹通道（2026-12-03-B1）"
       }
     ]
   },
@@ -861,13 +881,13 @@
       "民主党领袖公开反对",
       "感恩节后首周程序表决受阻"
     ],
-    "outcome": null,
+    "outcome": true,
     "probability": 0.65,
     "resolution_criteria": "众议院官网表决记录",
-    "resolved_date": null,
-    "review": null,
+    "resolved_date": "2026-12-03",
+    "review": "众议院 12 月 1 日以 249–176 通过终表（程序表决 213–210、终表 249–176），法案送交总统签署；按最后一次更新概率 65% 命中。",
     "statement": "BAAJA 在 2026 年 12 月 31 日前获众议院通过",
-    "status": "open",
+    "status": "resolved",
     "thread": "data-center-regulation",
     "updates": [
       {
@@ -884,6 +904,11 @@
         "date": "2026-12-02",
         "probability": 0.65,
         "reason": "众议院程序表决 213-210 通过，最终表决在即"
+      },
+      {
+        "date": "2026-12-03",
+        "probability": 0.65,
+        "reason": "众议院终表 249–176 通过，法案送交总统签署；白宫称特朗普将于 12 月 3 日签署（2026-12-03-C1）"
       }
     ]
   },

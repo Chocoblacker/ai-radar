@@ -13,13 +13,13 @@
 日报是地基，在此之上持续沉淀故事线、概念卡和预判，目标是看懂事情怎么演变，并尽量提前判断接下来会发生什么。
 
 ## 最新 7 天
+- [2026-12-03（周四）](daily/2026/12/2026-12-03.md) —— BAAJA 终表通过送交总统签署；黄仁勋承认芯片转运、司法部发传票；Anthropic 盘中再创 114.77 美元
 - [2026-12-02（周三）](daily/2026/12/2026-12-02.md) —— OpenAI 融资砍至 200 亿美元、IPO 推迟；BAAJA 程序表决通过；黄仁勋闭门访谈否认泄密
 - [2026-12-01（周二）](daily/2026/12/2026-12-01.md) —— Anthropic 大涨近 16% 收 106.45 美元、Amodei 推迟下一代预训练；英伟达升级出口管制合规；AI Agent 攻击一日两起
 - [2026-11-30（周一）](daily/2026/11/2026-11-30.md) —— OPEC+ 推迟 2027 年配额；白宫称证实芯片流入中国就收紧管制；黑五 AI Agent 购物创纪录
 - [2026-11-29（周日）](daily/2026/11/2026-11-29.md) —— 胡塞导弹首指利雅得；Blackwell 机架现身上海；比特币跌破 6 万美元
 - [2026-11-28（周六）](daily/2026/11/2026-11-28.md) —— 美股半日大涨、纳指年内转正至 +3.8%；A 股创两年多最大单日涨幅；301 关税进入各国博弈
 - [2026-11-27（周五）](daily/2026/11/2026-11-27.md) —— 英伟达停运东南亚四国 AI 服务器；韩国加息至 3.25%、美联储 12 月加息定价约 98%；感恩节亚欧股市普涨
-- [2026-11-26（周四）](daily/2026/11/2026-11-26.md) —— USTR 301 调查结果正式公布，中国封顶 20%；PCE 3.8%/GDP 4.3% 超预期，美股盘中巨震；芯片股继续暴跌
 
 
 
@@ -28,14 +28,14 @@
 
 ## 🔥 活跃故事线
 
-- [AI 融资潮](threads/ai-funding-wave.md) — OpenAI 融资砍至 200 亿美元、IPO 推迟至 2027 年上半年；Anthropic 盘中破首日开盘价、收 110.76 美元；12 月 15 日约 3 亿股解锁
-- [美联储利率路径](threads/fed-rate-path.md) — ISM 55.4、JOLTS 773.9 万双双超预期；预测市场 12 月加息定价约 95%；12 月 4 日非农、12 月 8–9 日 FOMC
-- [中东局势与油价](threads/middle-east-oil.md) — 伊朗称第三艘油轮触雷起火；布伦特盘中涨近 3% 至 92.93 美元、后一度逼近 95 美元；空载油轮运力自 8 月底以来下降 40%
-- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — TrendForce：Q3 DRAM 营收 1926 亿美元、Q4 合约价预计涨 10–15%；Q4 DRAM 合约价涨 ≥10% 预判上调至 85%
-- [Agent 安全](threads/agent-security.md) — 无新攻击披露；AWS 发布 Agent 治理组合拳；College Board 入侵调查结论待出
-- [AI 出口管制](threads/ai-export-controls.md) — 黄仁勋闭门访谈否认泄密；NYT 与路透曝 Megaspeed 133 亿美元合同；BAAJA 程序表决 213–210 通过
-- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — 穆迪：六家云商 2027 年 capex 将超 1 万亿美元、现金流跟不上；英伟达 CFO 回应一切完好；美股 12 月开门红
-- [数据中心监管](threads/data-center-regulation.md) — BAAJA 程序表决 213–210 通过、最终表决结果待公布；预判 P-2026-11-24-01 上调至 65%
+- [AI 融资潮](threads/ai-funding-wave.md) — Anthropic 盘中 114.77 美元、收 111.78 美元；OpenAI Foundation 资产 1670 亿美元；12 月 15 日约 3 亿股解锁
+- [美联储利率路径](threads/fed-rate-path.md) — ADP 7.6 万人符合预期；50bp 加息概率一日翻倍至约 11%；12 月 4 日非农、12 月 8–9 日 FOMC
+- [中东局势与油价](threads/middle-east-oil.md) — 再有两艘油轮触雷、合计五艘；布伦特逼近 96 美元；SPR 逼近 44 年低点
+- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — 美光长协延至 2031 年后、底价利润率高于历史峰值；Marvell 数据中心收入涨 75%；Q4 DRAM 合约价涨 ≥10% 预判维持 85%
+- [Agent 安全](threads/agent-security.md) — 单日新增 15 条 AI/MCP 漏洞；AISI 证实前沿模型可自主攻破加固网络；College Board 入侵调查结论待出
+- [AI 出口管制](threads/ai-export-controls.md) — 黄仁勋宣誓承认部分芯片确被转运；司法部向英伟达发传票；BAAJA 终表 249–176 通过
+- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — 贝莱德：七大巨头 2025–2030 年 capex 预测一年内从 2 万亿增至近 6 万亿美元、"建设≠需求"；Marvell 股价下跌折射 capex 持续性疑虑
+- [数据中心监管](threads/data-center-regulation.md) — BAAJA 终表 249–176 通过、只待总统签署；预判 P-2026-11-24-01 结案命中
 
 [完整故事线总览 →](threads/index.md)
 

@@ -79,7 +79,7 @@
       "主席 Warsh 公开表态的措辞转向"
     ],
     "outcome": null,
-    "probability": 0.89,
+    "probability": 0.92,
     "resolution_criteria": "美联储官网 12 月 FOMC 声明",
     "resolved_date": null,
     "review": null,
@@ -191,6 +191,11 @@
         "date": "2026-12-03",
         "probability": 0.89,
         "reason": "ADP 11 月私营就业增 7.6 万人符合预期；CME FedWatch 25bp 概率约 89%、50bp 约 11%，50bp 概率一日翻倍（2026-12-03-B2）"
+      },
+      {
+        "date": "2026-12-04",
+        "probability": 0.92,
+        "reason": "ISM 服务业 PMI 55.8 超预期；CME FedWatch 25bp 概率约 92%、50bp 约 8%（2026-12-04-B2、B6）"
       }
     ]
   },
@@ -289,6 +294,11 @@
         "date": "2026-12-03",
         "probability": 0.85,
         "reason": "美光称本季度 DRAM 价格继续小幅上涨；长协延至 2031 年后，存储短缺固化为合同结构（2026-12-03-A10）"
+      },
+      {
+        "date": "2026-12-04",
+        "probability": 0.85,
+        "reason": "高盛上调美光至买入、TrendForce 提示 2027 年涨幅收窄，Q4 本身未受影响（2026-12-04-A10）"
       }
     ]
   },
@@ -715,13 +725,13 @@
       "发出传票",
       "英伟达以已辞任为由拒绝"
     ],
-    "outcome": null,
-    "probability": 0.9,
+    "outcome": "hit",
+    "probability": 1.0,
     "resolution_criteria": "参议院银行委员会听证记录 / 直播显示黄仁勋出席作证",
-    "resolved_date": null,
-    "review": null,
+    "resolved_date": "2026-12-04",
+    "review": "黄仁勋 12 月 3 日出席参议院银行委员会公开听证并作证 3 个多小时，结案命中。",
     "statement": "黄仁勋在 2026 年 12 月 3 日出席参议院银行委员会公开听证",
-    "status": "open",
+    "status": "resolved",
     "thread": "ai-export-controls",
     "updates": [
       {
@@ -763,6 +773,11 @@
         "date": "2026-12-03",
         "probability": 0.9,
         "reason": "听证议程与时间已确认，黄仁勋为唯一证人；12 月 1 日闭门访谈与 12 月 2 日 Teter 受访均如期进行（2026-12-03-C2）"
+      },
+      {
+        "date": "2026-12-04",
+        "probability": 1.0,
+        "reason": "黄仁勋已出席 12 月 3 日参议院公开听证并作证 3 个多小时，结案命中（2026-12-04-C2）"
       }
     ]
   },
@@ -844,6 +859,11 @@
         "date": "2026-12-03",
         "probability": 0.75,
         "reason": "纳指 12 月 2 日跌 0.24%，12 月开局仍在反弹通道（2026-12-03-B1）"
+      },
+      {
+        "date": "2026-12-04",
+        "probability": 0.75,
+        "reason": "纳指 12 月 3 日涨约 0.3%，年内仍为正（2026-12-04-B1）"
       }
     ]
   },

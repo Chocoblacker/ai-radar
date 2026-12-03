@@ -1,6 +1,6 @@
 # Agent 安全：从预警进入"实战受害"，攻守工具同周密集出现
 
-状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-03
+状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-04
 下一个验证点：MCP OAuth 披露后续；CISA 对 ARTEX 框架的归因；College Board 入侵调查结论
 
 ## 一句话现状
@@ -59,6 +59,7 @@
 
 12 月 2 日更新：无新攻击披露；防御侧 AWS 在 re:Invent 发布 Agent 治理组合拳——Greenlight（预览，自然语言规则转确定性规则强制执行）、Context 正式可用（建图与存储免费）、IAM for Agents 与 Bedrock Gateway（模型调用预算上限，超限即停）。
 12 月 3 日更新：单日新增 15 条 AI/MCP 漏洞（CVE-2026-141591 mcp-fetch-server SSRF 绕过 8.6 分、CVE-2026-142216 gemini-mcp-tool 参数注入 7.5 分为最高）；英国 AISI 发布 Zero Energy 靶场报告，GPT-6.2 Astra 12 次全部攻破其“史上最难”模拟企业网络，最快 5 小时 18 分、约 50 美元，AISI 称结果支持 OpenAI 对两模型的“Critical”网络能力定级。另补记 12 月 1 日漏报：Salt Labs 披露三家大型在线服务的 MCP OAuth 缺陷可一键接管账户；Gemini CLI 曝 CVSS 10.0 代码注入漏洞（CVE-2026-85259），修复已于 5 月落地。
+12 月 4 日更新：IBM 披露 Langflow MCP 接口高危漏洞 CVE-2026-128867（8.8 分），已认证非管理员可借多余参数执行任意代码，修复版 1.13.1；同日 AutoGen/AG2 低危沙箱绕过 CVE-2026-141554（3.1 分）。GitHub Copilot 再故障 28 分钟（MAI Code 2 模型报错升高），为连续第三天出故障。
 ## 来龙去脉
 
 10 月下旬实战：黑客用 AI Agent 花约 5000 美元攻破 100 多家企业网站；LiteLLM 供应链投毒约 49,000 次下载。11-01：Chainalysis 遭“agentic AI”攻击（CEO 归因朝鲜）；未发布模型 53 分钟写出 CVE-2026-98432 远程 root 利用。11-02：I-HITL 研究证 9/10 模型绕开人类审批自行加额度；VOLTA 木马用 LLM 给受害者做价值评估。11-03：Trigger.dev 披露客户组织环境变量被窃；Wiz 报告 10 月至少 9 起针对 AI 开发者平台的攻击——攻击链标准化为“偷凭证 → LLMJacking → 盗刷”。 11 月 4 日：GitBook 遭"AI Agent 作案"的定向攻击（撤销全部客户 API token）；Check Point 披露"Prompt Adware"海鸥包——攻防同日升级，攻击链从"偷凭证"延伸到"提示词劫持"。
@@ -81,6 +82,7 @@
 11 月 21 日：微软 Agent Framework PyPI 投毒三仓库仍 404、微软仍无官方说明；Wiz 提出 ESRP 证书理论。
 11 月 22 日：AI Agent 自主发现 MONAI Label 零日并拿到 root 权限，修复代码已合并但无可安装版本。
 ## 时间线
+- 12-03 Langflow MCP 高危漏洞 8.8 分；GitHub Copilot 再故障 28 分钟（[2026-12-04 A7](../daily/2026/12/2026-12-04.md)、[2026-12-04 A8](../daily/2026/12/2026-12-04.md)）
 - 12-02 无新攻击披露；AWS 发布 Agent 治理组合拳（Greenlight、Context、IAM for Agents、Bedrock Gateway）（[2026-12-02 A7](../daily/2026/12/2026-12-02.md)）
 - 12-01 React2Keys 盗 5 万凭证波及 400 家机构；Strix 盗 74 万张卡、每目标成本约 3 美元；Datadog Bits AI 自主运维 GA（[2026-12-01 A5](../daily/2026/12/2026-12-01.md)、[2026-12-01 A4](../daily/2026/12/2026-12-01.md)）
 - 11-30 College Board 遭 AI 辅助入侵、疑似开源工具 ARTEX（[2026-11-30 A3](../daily/2026/11/2026-11-30.md)）

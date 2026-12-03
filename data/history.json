@@ -1,113 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "id": "2026-11-20-A1",
-    "link": "https://www.fool.com/investing/2026/11/19/anthropic-was-worth-111-50-on-its-first-day-of-trading-is-that-a-problem-for-investors/",
-    "title": "Anthropic 首日交易：定价 83 美元、募资 813 亿美元，开盘 111.50 美元、收盘 97.17 美元"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-A2",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-    "title": "Google 一日双发：Gemini 4 Neon 上线、Genie 4 向 Ultra 用户开放"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-A3",
-    "link": "https://dataconomy.com/2026/11/19/openai-launches-chatgpt-for-accounting-with-finance/",
-    "title": "OpenAI 推出 ChatGPT for Accounting，接通 QuickBooks、Xero 等 7 家财会系统"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-A4",
-    "link": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-    "title": "路透曝 Meta 个人助手 Muse 串号：员工称其读取他人 Signal 消息、错发私人对话"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-A5",
-    "link": "https://pivotnews.ai/five/openai-releases-gpt-6-2-astra-and-claims-benchmark-lead",
-    "title": "GPT-6.2 系统卡披露：Astra 首获「自我改进 High」评级，双模型网络安全均为 Critical"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-A6",
-    "link": "https://pivotnews.ai/five/harvard-working-paper-ties-ai-coding-agents-to-slower-code",
-    "title": "哈佛工作论文：AI 编程 Agent 让代码量 +30%，评审时间却 +49%"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-A7",
-    "link": "https://finnhub.io/?q=%22NVDA%22",
-    "title": "英伟达股价六连跌收 145.98 美元，分析师分化；猎头已接触 Arm CEO Haas"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-A8",
-    "link": "https://www.kcau9.com/business/press-releases/cision/20261118SF01838/palo-alto-networks-to-acquire-applied-compute-bringing-secure-open-weight-ai-to-the-enterprise/",
-    "title": "Palo Alto Networks 45 亿美元全股票收购 AI 创业公司 Applied Compute"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-A9",
-    "link": "https://www.calcalistech.com/ctechnews/article/uckadwd7r",
-    "title": "亚马逊收购 Decart 有望感恩节前达成，计划在 re:Invent 上公布"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-A10",
-    "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/deutsche-telekom-advances-sovereign-ai-in-germany",
-    "title": "德国电信向 Mistral 注资 1 亿欧元，慕尼黑 AI 工厂追加 2.5 亿欧元"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-B1",
-    "link": "https://wixx.com/2026/11/19/wall-street-slides-as-anthropics-debut-fails-to-revive-ai-enthusiasm/",
-    "title": "美股周四全线大跌，标普五连跌；Anthropic 首秀冲高回落未能救市"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-B2",
-    "link": "https://www.sharecast.com/news/market-report-asia/asia-report-asia-report-stocks-mixed-as-attention-turns-to-shenzhen-summit--24228042.html",
-    "title": "亚洲周四分化：日经 +0.71%、KOSPI +1.39%，恒生 -1.95%、台股 -4.40%"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-B3",
-    "link": "https://www.zacks.com/stock/news/3032598/jobless-claims-increased-more-than-expected",
-    "title": "美国初请失业金 20.3 万、费城联储指数骤降至 6.3；12 月加息 25bp 定价仍约 95%"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-B4",
-    "link": "https://finnhub.io/?q=%22BTC%22",
-    "title": "比特币跌破 6.2 万美元、黄金盘中跌破 3700 美元；胡塞再袭利雅得，霍尔木兹原油流量腰斩"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-C1",
-    "link": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261119_12063139.html",
-    "title": "特朗普—习近平深圳会晤：AI 安全「最低限度护栏」口头共识，芯片管制与稀土无突破"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-C2",
-    "link": "https://www.usatoday.com/story/news/world/2026/11/19/trump-china-russia-xi-putin-apec-summit/92856409007/",
-    "title": "美中俄史上首次三方会晤：约 90 分钟，四点「和平宣言」"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-C3",
-    "link": "https://www.overduinpllc.com/post/after-the-affair-how-washington-is-rewriting-ai-chip-rules",
-    "title": "BIS 远程算力新规 11 月 19 日正式生效：联邦公报号、90 天宽限期与意见截止日落地"
-  },
-  {
-    "date": "2026-11-20",
-    "id": "2026-11-20-B5",
-    "link": "https://www.kitco.com/news/off-the-wire/2026-11-19/feds-jefferson-says-ai-boosting-inflation-productivity-impact-possible",
-    "title": "美联储副主席杰斐逊：AI 建设正在推高通胀，生产率红利「在未来」"
-  },
-  {
     "date": "2026-11-21",
     "id": "2026-11-21-A1",
     "link": "https://www.anthropic.com/news/ipo-close",
@@ -1456,5 +1348,119 @@
     "id": "2026-12-03-C3",
     "link": "https://www.thehindubusinessline.com/news/india-us-to-wrap-up-three-day-talks-on-first-phase-of-proposed-trade-pact-today/article71768037.ece/amp/",
     "title": "301 关税：美印三天谈判 12 月 2 日结束，印方称双边贸易协定“处于高级阶段”"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-A1",
+    "link": "https://duke.fm/2026/12/03/anthropic-hits-record-high-as-post-ipo-slump-fades/",
+    "title": "Anthropic 收盘再创历史新高 122.18 美元，六连涨抹平上市首周跌幅"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-A2",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "title": "Google 发布 Gemini 4 Live 与 Live Translate：语音首响 0.39 秒，翻译提速近一倍"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-A3",
+    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "title": "OpenAI 与 SpaceX 达成新协议，撤销对 Cursor（现 Grok Build）的断供"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-A4",
+    "link": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+    "title": "Challenger 11 月裁员报告：AI 归因裁员单月 20,992 人，创 5 月以来新高"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-A5",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "title": "Ai2 发布开源视觉语言模型 Molmo 3（4B/8B），主打 3D 空间理解"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-A6",
+    "link": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+    "title": "Salesforce 发布开源语音 Agent 模型 SOV-Omni-1-Mini，听到语音直接调工具"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-A7",
+    "link": "https://www.ibm.com/support/pages/node/7297616",
+    "title": "Langflow 再曝 MCP 接口高危漏洞（CVE-2026-128867，8.8 分）"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-A8",
+    "link": "https://www.githubstatus.com/incidents",
+    "title": "GitHub Copilot 再故障 28 分钟，MAI Code 2 模型报错升高"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-A9",
+    "link": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612030015",
+    "title": "亚马逊下一代 AI 芯片将用三星、SK 海力士的 HBM4/HBM4E"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-A10",
+    "link": "https://www.barrons.com/articles/micron-stock-memory-prices-859441c2",
+    "title": "高盛上调美光至“买入”，但 TrendForce 预计 DRAM 涨价 2027 年逐季收窄"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-B1",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026",
+    "title": "美股 12 月 3 日：道指七连涨终结、纳指涨约 0.3%，英伟达收复盘中跌幅"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-B2",
+    "link": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+    "title": "美国 11 月 ISM 服务业 PMI 升至 55.8，超预期，新订单创 2021 年底以来最强"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-B3",
+    "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+    "title": "加密安全担忧引爆两极行情：比特币单日暴跌约 12%，网安股 CrowdStrike 涨 13.5%"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-B4",
+    "link": "https://longbridge.com/en/news/307592063",
+    "title": "港股三连跌、A 股小幅收跌，日经、KOSPI 大涨，亚太分化"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-B5",
+    "link": "https://www.devdiscourse.com/article/international/4015543-global-markets-tech-stocks-lag-as-traders-weigh-ai-trade-fed-path?amp",
+    "title": "布伦特约 95.70 美元，金价约 3,662 美元，10 年期美债收益率 5.08%"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-B6",
+    "link": "https://www.fxstreet.com/news/eur-usd-price-forecast-holds-losses-near-10800-bearish-tone-prevails-amid-oversold-conditions-202612030626",
+    "title": "12 月加息 25bp 概率约 92%，50bp 押注降温至约 8%"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-C1",
+    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+    "title": "特朗普 12 月 3 日签署 BAAJA，法案正式成法"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-C2",
+    "link": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/",
+    "title": "黄仁勋参议院公开听证遭两党围攻，委员会授权传唤商务部长 Lutnick"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "2026-12-04-C3",
+    "link": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/",
+    "title": "路透：英伟达曾就 H200 对华销售条件征求阿里、字节的意见"
   }
 ]

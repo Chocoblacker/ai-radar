@@ -13,13 +13,13 @@
 日报是地基，在此之上持续沉淀故事线、概念卡和预判，目标是看懂事情怎么演变，并尽量提前判断接下来会发生什么。
 
 ## 最新 7 天
+- [2026-12-05（周六）](daily/2026/12/2026-12-05.md) —— 非农意外减少 6,000 人、加息概率升至约 94.6%；OpenAI 收入停滞引爆全球 AI 股抛售；英伟达预计错过 10-Q 截止日
 - [2026-12-04（周五）](daily/2026/12/2026-12-04.md) —— BAAJA 签署成法、黄仁勋听证遭围攻；比特币单日暴跌约 12%、网安股暴涨；Anthropic 收 122.18 美元创历史新高
 - [2026-12-03（周四）](daily/2026/12/2026-12-03.md) —— BAAJA 终表通过送交总统签署；黄仁勋承认芯片转运、司法部发传票；Anthropic 盘中再创 114.77 美元
 - [2026-12-02（周三）](daily/2026/12/2026-12-02.md) —— OpenAI 融资砍至 200 亿美元、IPO 推迟；BAAJA 程序表决通过；黄仁勋闭门访谈否认泄密
 - [2026-12-01（周二）](daily/2026/12/2026-12-01.md) —— Anthropic 大涨近 16% 收 106.45 美元、Amodei 推迟下一代预训练；英伟达升级出口管制合规；AI Agent 攻击一日两起
 - [2026-11-30（周一）](daily/2026/11/2026-11-30.md) —— OPEC+ 推迟 2027 年配额；白宫称证实芯片流入中国就收紧管制；黑五 AI Agent 购物创纪录
 - [2026-11-29（周日）](daily/2026/11/2026-11-29.md) —— 胡塞导弹首指利雅得；Blackwell 机架现身上海；比特币跌破 6 万美元
-- [2026-11-28（周六）](daily/2026/11/2026-11-28.md) —— 美股半日大涨、纳指年内转正至 +3.8%；A 股创两年多最大单日涨幅；301 关税进入各国博弈
 
 
 
@@ -28,14 +28,14 @@
 
 ## 🔥 活跃故事线
 
-- [AI 融资潮](threads/ai-funding-wave.md) — Anthropic 收 122.18 美元创历史新高；12 月 15 日约 3 亿股解锁
-- [美联储利率路径](threads/fed-rate-path.md) — ISM 服务业 55.8 超预期；25bp 概率约 92%、50bp 约 8%；12 月 4 日非农、12 月 8–9 日 FOMC
-- [中东局势与油价](threads/middle-east-oil.md) — 布伦特约 95.70 美元；霍尔木兹再传油轮遇袭报道
-- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — 高盛上调美光至买入、股价涨 5.6%；亚马逊下一代芯片用 HBM4/HBM4E；12 月 17 日美光财报
-- [Agent 安全](threads/agent-security.md) — Langflow MCP 高危漏洞 8.8 分；GitHub Copilot 再故障 28 分钟
-- [AI 出口管制](threads/ai-export-controls.md) — BAAJA 签署成法；黄仁勋听证遭围攻、Lutnick 传唤授权；H200 条件曾征求阿里与字节意见
-- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — BAAJA 成法要求数据中心自付电网成本；贝莱德：七大巨头 2025–2030 年 capex 预测一年内从 2 万亿增至近 6 万亿美元
-- [数据中心监管](threads/data-center-regulation.md) — BAAJA 签署成法，FERC 90 天倒计时启动
+- [AI 融资潮](threads/ai-funding-wave.md) — Anthropic 加入纳斯达克 100、12 月 21 日生效；OpenAI 年化收入停滞约 500 亿美元；12 月 15 日约 3 亿股解锁
+- [美联储利率路径](threads/fed-rate-path.md) — 非农减少 6,000 人、失业率 4.0%；25bp 概率约 94.6%；12 月 8–9 日 FOMC
+- [中东局势与油价](threads/middle-east-oil.md) — 布伦特约 90.6 美元、连续第二日下跌；现货金反弹至约 3,740 美元附近
+- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — Solidigm 放弃 450 亿美元 NAND 厂；英特尔 9 倍掩模版 EMIB-T 量产；12 月 17 日美光财报
+- [Agent 安全](threads/agent-security.md) — GitHub Actions 故障 1.5 小时、波及 Copilot Mission Control
+- [AI 出口管制](threads/ai-export-controls.md) — 白宫 AI 工作组定审计截止日；特朗普称传唤 Lutnick"有些侮辱人"；英伟达预计错过 10-Q 截止日
+- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — OpenAI 收入停滞冲击 AI 股；台积电再追加 1000 亿美元在美投资
+- [数据中心监管](threads/data-center-regulation.md) — 台积电追加 1000 亿美元在美投资；FERC 90 天倒计时进行中
 
 [完整故事线总览 →](threads/index.md)
 

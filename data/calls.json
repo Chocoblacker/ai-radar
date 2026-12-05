@@ -79,7 +79,7 @@
       "主席 Warsh 公开表态的措辞转向"
     ],
     "outcome": null,
-    "probability": 0.92,
+    "probability": 0.94,
     "resolution_criteria": "美联储官网 12 月 FOMC 声明",
     "resolved_date": null,
     "review": null,
@@ -196,6 +196,11 @@
         "date": "2026-12-04",
         "probability": 0.92,
         "reason": "ISM 服务业 PMI 55.8 超预期；CME FedWatch 25bp 概率约 92%、50bp 约 8%（2026-12-04-B2、B6）"
+      },
+      {
+        "date": "2026-12-05",
+        "probability": 0.94,
+        "reason": "11 月非农减少 6,000 人、失业率 4.0%，CME FedWatch 12 月加息 25bp 概率约 94.6%、50bp 约 5.4%，非农爆冷未动摇加息预期（2026-12-05-B1）"
       }
     ]
   },
@@ -299,6 +304,11 @@
         "date": "2026-12-04",
         "probability": 0.85,
         "reason": "高盛上调美光至买入、TrendForce 提示 2027 年涨幅收窄，Q4 本身未受影响（2026-12-04-A10）"
+      },
+      {
+        "date": "2026-12-05",
+        "probability": 0.85,
+        "reason": "Solidigm 放弃的是 NAND 厂，DRAM 紧缺逻辑未变；TrendForce 提示 2027 年涨幅收窄（2026-12-05-A10）"
       }
     ]
   },
@@ -864,6 +874,11 @@
         "date": "2026-12-04",
         "probability": 0.75,
         "reason": "纳指 12 月 3 日涨约 0.3%，年内仍为正（2026-12-04-B1）"
+      },
+      {
+        "date": "2026-12-05",
+        "probability": 0.75,
+        "reason": "纳指 12 月 4 日跌约 2%，但周线仍收涨，年内仍为正（2026-12-05-B2）"
       }
     ]
   },
@@ -959,5 +974,32 @@
     "outcome": true,
     "resolved_date": "2026-11-26",
     "review": "命中：USTR 11 月 25 日在官网公布 14 项 301 调查认定结论，并在《联邦公报》预发布公告中列出拟加征税率清单（中国 20%、越南 35%、欧盟/日本/韩国/台湾 15% 等），符合结案标准“公布调查结果与加征清单”。注意：目前为提案阶段，书面意见 2027 年 1 月 5 日截止、听证会 1 月 25 日，正式加征尚待听证后落地。按 70% 概率提前 36 天兑现。"
+  },
+  {
+    "basis": [
+      "2026-12-05-A8"
+    ],
+    "created": "2026-12-05",
+    "deadline": "2026-12-09",
+    "id": "P-2026-12-05-01",
+    "leading_indicators": [
+      "EDGAR 是否出现英伟达 10-Q 或 12b-25 迟交通知",
+      "英伟达 IR 是否发布补交说明"
+    ],
+    "outcome": null,
+    "probability": 0.8,
+    "resolution_criteria": "SEC EDGAR 查询英伟达截至 2026 年 10 月 25 日财季 10-Q 的提交记录",
+    "resolved_date": null,
+    "review": null,
+    "statement": "英伟达在 2026 年 12 月 9 日 12b-25 宽限期截止前提交截至 2026 年 10 月 25 日财季的 10-Q",
+    "status": "open",
+    "thread": "ai-export-controls",
+    "updates": [
+      {
+        "date": "2026-12-05",
+        "probability": 0.8,
+        "reason": "Semafor 称英伟达预计错过 12 月 4 日 10-Q 截止日；迟交可宽限 5 天至 12 月 9 日，财报 11 月 17 日已发、只剩风险披露复核，按期补交是大概率事件（2026-12-05-A8）"
+      }
+    ]
   }
 ]

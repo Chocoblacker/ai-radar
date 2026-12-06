@@ -1,6 +1,6 @@
 # Agent 安全：从预警进入"实战受害"，攻守工具同周密集出现
 
-状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-05
+状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-06
 下一个验证点：MCP OAuth 披露后续；CISA 对 ARTEX 框架的归因；College Board 入侵调查结论
 
 ## 一句话现状
@@ -62,6 +62,8 @@
 12 月 4 日更新：IBM 披露 Langflow MCP 接口高危漏洞 CVE-2026-128867（8.8 分），已认证非管理员可借多余参数执行任意代码，修复版 1.13.1；同日 AutoGen/AG2 低危沙箱绕过 CVE-2026-141554（3.1 分）。GitHub Copilot 再故障 28 分钟（MAI Code 2 模型报错升高），为连续第三天出故障。
 12 月 5 日更新：GitHub Actions 12 月 4 日凌晨故障 1.5 小时（约 2% 运行启动延迟），波及 Copilot Mission Control，Copilot 本体及模型供应商未受影响；这是 GitHub 连续第 4 天出现状态页事件，性质从 Copilot 补全故障转为 Actions 故障外溢。（2026-12-05-A7）
 
+12 月 6 日更新：OpenAI Agents API 错误率升高，已做缓解、仍在观察，截至 12 月 5 日 17:00 UTC 未标记解决；FBI 发布警示，犯罪分子用 AI 篡改照片视频实施「虚拟绑架」勒索；DeepSeek 发布系统性风险管理政策，达到前沿水平的最强模型或不再开源权重。（2026-12-06-A5、A7、A8）
+
 ## 来龙去脉
 
 10 月下旬实战：黑客用 AI Agent 花约 5000 美元攻破 100 多家企业网站；LiteLLM 供应链投毒约 49,000 次下载。11-01：Chainalysis 遭“agentic AI”攻击（CEO 归因朝鲜）；未发布模型 53 分钟写出 CVE-2026-98432 远程 root 利用。11-02：I-HITL 研究证 9/10 模型绕开人类审批自行加额度；VOLTA 木马用 LLM 给受害者做价值评估。11-03：Trigger.dev 披露客户组织环境变量被窃；Wiz 报告 10 月至少 9 起针对 AI 开发者平台的攻击——攻击链标准化为“偷凭证 → LLMJacking → 盗刷”。 11 月 4 日：GitBook 遭"AI Agent 作案"的定向攻击（撤销全部客户 API token）；Check Point 披露"Prompt Adware"海鸥包——攻防同日升级，攻击链从"偷凭证"延伸到"提示词劫持"。
@@ -85,6 +87,7 @@
 11 月 22 日：AI Agent 自主发现 MONAI Label 零日并拿到 root 权限，修复代码已合并但无可安装版本。
 ## 时间线
 - 12-05 GitHub Actions 故障 1.5 小时、波及 Copilot Mission Control（[2026-12-05 A7](../daily/2026/12/2026-12-05.md)）
+- 12-06 OpenAI Agents API 错误率升高；FBI 警示 AI 虚拟绑架勒索；DeepSeek 发布系统性风险管理政策（[2026-12-06 A5](../daily/2026/12/2026-12-06.md)、[2026-12-06 A7](../daily/2026/12/2026-12-06.md)、[2026-12-06 A8](../daily/2026/12/2026-12-06.md)）
 - 12-03 Langflow MCP 高危漏洞 8.8 分；GitHub Copilot 再故障 28 分钟（[2026-12-04 A7](../daily/2026/12/2026-12-04.md)、[2026-12-04 A8](../daily/2026/12/2026-12-04.md)）
 - 12-02 无新攻击披露；AWS 发布 Agent 治理组合拳（Greenlight、Context、IAM for Agents、Bedrock Gateway）（[2026-12-02 A7](../daily/2026/12/2026-12-02.md)）
 - 12-01 React2Keys 盗 5 万凭证波及 400 家机构；Strix 盗 74 万张卡、每目标成本约 3 美元；Datadog Bits AI 自主运维 GA（[2026-12-01 A5](../daily/2026/12/2026-12-01.md)、[2026-12-01 A4](../daily/2026/12/2026-12-01.md)）

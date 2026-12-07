@@ -1,6 +1,6 @@
 # Agent 安全：从预警进入"实战受害"，攻守工具同周密集出现
 
-状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-07
+状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-08
 下一个验证点：MCP OAuth 披露后续；CISA 对 ARTEX 框架的归因；College Board 入侵调查结论
 
 ## 一句话现状
@@ -63,6 +63,7 @@
 12 月 5 日更新：GitHub Actions 12 月 4 日凌晨故障 1.5 小时（约 2% 运行启动延迟），波及 Copilot Mission Control，Copilot 本体及模型供应商未受影响；这是 GitHub 连续第 4 天出现状态页事件，性质从 Copilot 补全故障转为 Actions 故障外溢。（2026-12-05-A7）
 
 12 月 6 日更新：OpenAI Agents API 错误率升高，已做缓解、仍在观察，截至 12 月 5 日 17:00 UTC 未标记解决；FBI 发布警示，犯罪分子用 AI 篡改照片视频实施「虚拟绑架」勒索；DeepSeek 发布系统性风险管理政策，达到前沿水平的最强模型或不再开源权重。（2026-12-06-A5、A7、A8）
+12 月 8 日更新：Anthropic CEO Amodei 支持“有条件全球 AI 暂停”（须中国加入、可核查）；OpenAI 首席科学家 Pachocki 呼吁设定以 perplexity 为标尺的可执行“停止点”；Anthropic 因 AI 编程量暴涨弃用 Git、自研版本控制系统 Scion；韩国 NHN Cloud 国家 AI 数据中心遭入侵，攻击者利用英伟达 GPU 驱动漏洞攻破容器并感染 hypervisor。（2026-12-08-A1、A2、A3、A13）
 
 12 月 7 日更新：Anthropic 与 OpenAI 罕见联合声明，未发布模型发现互联网加密数学弱点，两家把后量子迁移从“数年后”提前至 2027 年上半年；DeepSeek 系统性风险管理政策文件被悄悄下线、链接已 404，原因未说明；Google Antigravity 周活用户达 500 万，负责人宣布为所有人重置 Gemini 配额。（2026-12-07-A1、A2、A3）
 

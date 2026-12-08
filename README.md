@@ -13,14 +13,13 @@
 日报是地基，在此之上持续沉淀故事线、概念卡和预判，目标是看懂事情怎么演变，并尽量提前判断接下来会发生什么。
 
 ## 最新 7 天
+- [2026-12-09（周三）](daily/2026/12/2026-12-09.md) —— 微软白皮书呼吁立法封顶最危险 AI 能力；司法部首次在法庭文件指控 Megaspeed 转运芯片；英伟达 10-Q 仍未提交
 - [2026-12-08（周二）](daily/2026/12/2026-12-08.md) —— 美股周一再遭 AI 抛售，Anthropic 跌约 8%、英伟达跌约 6.5%；两家实验室最高层同日谈"限速"；FBI 单独调查 Alice Huang
 - [2026-12-07（周一）](daily/2026/12/2026-12-07.md) —— 比特币周日反弹约 15% 收复 4.6 万美元；Anthropic 与 OpenAI 联合声明、后量子迁移提前至 2027 年上半年；司法部长称无证据表明英伟达触犯刑法
 - [2026-12-06（周日）](daily/2026/12/2026-12-06.md) —— 比特币跌破 42,000 美元、两日回撤约 30%；英伟达确认错过 10-Q 截止日；台积电澄清无新增 1000 亿美元投资
 - [2026-12-05（周六）](daily/2026/12/2026-12-05.md) —— 非农意外减少 6,000 人、加息概率升至约 94.6%；OpenAI 收入停滞引爆全球 AI 股抛售；英伟达预计错过 10-Q 截止日
 - [2026-12-04（周五）](daily/2026/12/2026-12-04.md) —— BAAJA 签署成法、黄仁勋听证遭围攻；比特币单日暴跌约 12%、网安股暴涨；Anthropic 收 122.18 美元创历史新高
 - [2026-12-03（周四）](daily/2026/12/2026-12-03.md) —— BAAJA 终表通过送交总统签署；黄仁勋承认芯片转运、司法部发传票；Anthropic 盘中再创 114.77 美元
-- [2026-12-02（周三）](daily/2026/12/2026-12-02.md) —— OpenAI 融资砍至 200 亿美元、IPO 推迟；BAAJA 程序表决通过；黄仁勋闭门访谈否认泄密
-
 
 
 
@@ -28,14 +27,14 @@
 
 ## 🔥 活跃故事线
 
-- [AI 融资潮](threads/ai-funding-wave.md) — Anthropic 跌约 8% 收 115.83 美元、终结七连涨；CoreWeave 30 亿美元股权融资、蓝色起源超 100 亿美元融资；12 月 15 日约 3 亿股解锁
-- [美联储利率路径](threads/fed-rate-path.md) — 25bp 概率约 96.6%、基本持平；12 月 8–9 日 FOMC
-- [中东局势与油价](threads/middle-east-oil.md) — 阿曼湾油轮遇袭，布伦特反弹至 93 美元上方；现货金约 3,760 美元
-- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — 汇丰预测 ASIC 明年占 HBM 需求 47%；AMD 警告存储短缺限制增长、美光退出手机 NAND；12 月 17 日美光财报
-- [Agent 安全](threads/agent-security.md) — Amodei 支持有条件全球暂停、Pachocki 呼吁设定"停止点"；NHN Cloud GPU 驱动漏洞致数据中心失守
-- [AI 出口管制](threads/ai-export-controls.md) — FBI 单独调查 Alice Huang 是否违反外国代理人法；万斯称黄仁勋不在调查之列；12 月 9 日 10-Q 宽限期截止
-- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — CoreWeave 30 亿美元融资称订单资金有着落；特斯拉与 SpaceX 合并告吹；12 月 9 日博通财报
-- [数据中心监管](threads/data-center-regulation.md) — 台积电第五厂动工、A14 将在美生产；FERC 90 天倒计时进行中
+- [AI 融资潮](threads/ai-funding-wave.md) — Anthropic 盘中巨震 110.48–120.24 美元、五州要求推迟纳入指数；12 月 15 日约 3 亿股解锁
+- [美联储利率路径](threads/fed-rate-path.md) — 25bp 概率约 94.9%、略有回落；12 月 9 日 FOMC 决议与点阵图
+- [中东局势与油价](threads/middle-east-oil.md) — 布伦特约 89.92 美元持平，LNG 船在霍尔木兹海峡遭袭；现货金约 3,797 美元
+- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — HBM 明年价格预计翻倍，HBM4 每 Gb 达 4–5 美元；12 月 17 日美光财报
+- [Agent 安全](threads/agent-security.md) — 微软白皮书呼吁立法封顶最危险能力、Anthropic 禁用 Claude 破密码学；BBC 越狱调查
+- [AI 出口管制](threads/ai-export-controls.md) — 司法部起诉书首次在法庭文件指控 Megaspeed 转运芯片；12 月 9 日 10-Q 宽限期截止
+- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — 博通财报前瞻：AI 收入预期 217 亿美元；12 月 9 日博通财报
+- [数据中心监管](threads/data-center-regulation.md) — NDAA 妥协文本仍未公布，三项芯片法案命运未定；FERC 90 天倒计时进行中
 
 [完整故事线总览 →](threads/index.md)
 

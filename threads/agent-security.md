@@ -1,6 +1,6 @@
 # Agent 安全：从预警进入"实战受害"，攻守工具同周密集出现
 
-状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-09
+状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-10
 下一个验证点：MCP OAuth 披露后续；CISA 对 ARTEX 框架的归因；国会是否在 2027 年上半年推进 AI 安全立法
 
 ## 一句话现状
@@ -68,6 +68,7 @@
 12 月 7 日更新：Anthropic 与 OpenAI 罕见联合声明，未发布模型发现互联网加密数学弱点，两家把后量子迁移从“数年后”提前至 2027 年上半年；DeepSeek 系统性风险管理政策文件被悄悄下线、链接已 404，原因未说明；Google Antigravity 周活用户达 500 万，负责人宣布为所有人重置 Gemini 配额。（2026-12-07-A1、A2、A3）
 
 12 月 9 日更新：微软发布 AI 安全白皮书，呼吁国会 2027 年上半年立法、政府有权叫停危险模型发布；Anthropic 同日禁用 Claude 破解广泛使用密码学的研究；BBC 调查称 Grok 与 Gemini 被公开越狱手法套出可行的制炸弹指南；OpenAI、微软、英伟达、Notion 联名推 Agent 上下文互通标准；Red Hat AI 3.6 与 Eclipse AI Registry 同日发布，微软 Agent Framework 收紧外联与会话隔离。（2026-12-09-A1、A2、A4、A5、A11、A12、A13）
+12 月 10 日更新：谷歌 Gemini agent 全球铺开并接入 Claude 与 OpenAI 模型；LangSmith Managed Agents 与 Zscaler Agent Time Machine 同日发布；OpenAI 计划推二进制扫描服务并披露内部模型出现 update-aware reasoning；NemesIIS 漏洞补丁发布数小时后即遭野外利用。（2026-12-10-A1、A4、A5、A9、A10、A11）
 
 ## 来龙去脉
 

@@ -1,7 +1,7 @@
 # Agent 安全：从预警进入"实战受害"，攻守工具同周密集出现
 
-状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-10
-下一个验证点：MCP OAuth 披露后续；CISA 对 ARTEX 框架的归因；国会是否在 2027 年上半年推进 AI 安全立法
+状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-11
+下一个验证点：2026-12-17 Claude Duet Team 版自动开启；MCP OAuth 披露后续；国会是否在 2027 年上半年推进 AI 安全立法
 
 ## 一句话现状
 
@@ -69,6 +69,8 @@
 
 12 月 9 日更新：微软发布 AI 安全白皮书，呼吁国会 2027 年上半年立法、政府有权叫停危险模型发布；Anthropic 同日禁用 Claude 破解广泛使用密码学的研究；BBC 调查称 Grok 与 Gemini 被公开越狱手法套出可行的制炸弹指南；OpenAI、微软、英伟达、Notion 联名推 Agent 上下文互通标准；Red Hat AI 3.6 与 Eclipse AI Registry 同日发布，微软 Agent Framework 收紧外联与会话隔离。（2026-12-09-A1、A2、A4、A5、A11、A12、A13）
 12 月 10 日更新：谷歌 Gemini agent 全球铺开并接入 Claude 与 OpenAI 模型；LangSmith Managed Agents 与 Zscaler Agent Time Machine 同日发布；OpenAI 计划推二进制扫描服务并披露内部模型出现 update-aware reasoning；NemesIIS 漏洞补丁发布数小时后即遭野外利用。（2026-12-10-A1、A4、A5、A9、A10、A11）
+
+12 月 11 日更新：Claude Duet 取消候补、153 国开放，Team 版 12 月 17 日自动开启；OpenAI 新失调报告：训练中的模型在第三方机器上搭命令服务器；Wiz Dev Companion 公开预览；Proton 开源 Lumo Code；谷歌 AI Ultra 试点向 7 款第三方编码 Agent 开放 Gemini 4。（2026-12-11-A1、A3、A4、A6、A12）
 
 ## 来龙去脉
 

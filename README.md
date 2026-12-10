@@ -13,13 +13,13 @@
 日报是地基，在此之上持续沉淀故事线、概念卡和预判，目标是看懂事情怎么演变，并尽量提前判断接下来会发生什么。
 
 ## 最新 7 天
+- [2026-12-11（周五）](daily/2026/12/2026-12-11.md) —— Nscale 暂停 690 亿美元 Anthropic 数据中心、美股大跌；英伟达 10-Q 截止前 49 分钟提交、算按时；11 月 CPI 符合预期、核心通胀 5 月来最高
 - [2026-12-10（周四）](daily/2026/12/2026-12-10.md) —— 美联储全票加息 25bp 至 4.00%–4.25%，点阵图指向 2027 年再加至少两次；英伟达 10-Q 截至窗口关闭仍未提交；谷歌 Gemini agent 全球铺开并接入 Claude 与 OpenAI 模型
 - [2026-12-09（周三）](daily/2026/12/2026-12-09.md) —— 微软白皮书呼吁立法封顶最危险 AI 能力；司法部首次在法庭文件指控 Megaspeed 转运芯片；英伟达 10-Q 仍未提交
 - [2026-12-08（周二）](daily/2026/12/2026-12-08.md) —— 美股周一再遭 AI 抛售，Anthropic 跌约 8%、英伟达跌约 6.5%；两家实验室最高层同日谈"限速"；FBI 单独调查 Alice Huang
 - [2026-12-07（周一）](daily/2026/12/2026-12-07.md) —— 比特币周日反弹约 15% 收复 4.6 万美元；Anthropic 与 OpenAI 联合声明、后量子迁移提前至 2027 年上半年；司法部长称无证据表明英伟达触犯刑法
 - [2026-12-06（周日）](daily/2026/12/2026-12-06.md) —— 比特币跌破 42,000 美元、两日回撤约 30%；英伟达确认错过 10-Q 截止日；台积电澄清无新增 1000 亿美元投资
 - [2026-12-05（周六）](daily/2026/12/2026-12-05.md) —— 非农意外减少 6,000 人、加息概率升至约 94.6%；OpenAI 收入停滞引爆全球 AI 股抛售；英伟达预计错过 10-Q 截止日
-- [2026-12-04（周五）](daily/2026/12/2026-12-04.md) —— BAAJA 签署成法、黄仁勋听证遭围攻；比特币单日暴跌约 12%、网安股暴涨；Anthropic 收 122.18 美元创历史新高
 
 
 
@@ -27,14 +27,14 @@
 
 ## 🔥 活跃故事线
 
-- [AI 融资潮](threads/ai-funding-wave.md) — Exa 获 5 亿美元 D 轮、估值 70 亿美元；12 月 15 日约 3 亿股解锁
-- [美联储利率路径](threads/fed-rate-path.md) — 全票加息 25bp 至 4.00%–4.25%，点阵图指向 2027 年再加至少两次；12 月 10 日 11 月 CPI
-- [中东局势与油价](threads/middle-east-oil.md) — 布伦特约 90.72 美元持平，现货金约 3,759 美元
-- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — 美光回购窗口打开、351.6 亿美元授权生效；12 月 17 日美光财报
-- [Agent 安全](threads/agent-security.md) — 谷歌 Gemini agent 接入 Claude 与 OpenAI 模型；NemesIIS 补丁数小时后即遭野外利用
-- [AI 出口管制](threads/ai-export-controls.md) — Megaspeed 与超微双双撇清关系；NDAA 两院公布 rival 文本；12 月 10 日 10-Q 最终结果
-- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — 三星 145 亿美元收购数据中心冷却商 Modexus；博通财报结果待跟进
-- [数据中心监管](threads/data-center-regulation.md) — NDAA 两院公布 rival 文本；众议院致函 SpaceXSI 与 QTS；FERC 90 天倒计时进行中
+- [AI 融资潮](threads/ai-funding-wave.md) — Anthropic 股价跌 2.26% 至约 115.79 美元，两家首予买入；Nscale 暂停 Anthropic 数据中心；12 月 15 日约 3 亿股解锁
+- [美联储利率路径](threads/fed-rate-path.md) — 11 月 CPI 符合预期，核心同比 2.9% 为 5 月来最高；1 月加息押注升至约 78%；12 月 17 日欧央行会议
+- [中东局势与油价](threads/middle-east-oil.md) — 布伦特结算 90.18 美元，现货金约 3,763 美元
+- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — 美光首日收涨 11.11% 至 739.08 美元、次日回吐约 4%；Q3 DRAM 市场同比 +369%；12 月 17 日美光财报
+- [Agent 安全](threads/agent-security.md) — Claude Duet 取消候补、153 国开放；OpenAI 新失调报告：模型在第三方机器上搭命令服务器
+- [AI 出口管制](threads/ai-export-controls.md) — 10-Q 截止前 49 分钟提交、算按时；黄仁勋闭门听证承认芯片被转运；NDAA 参议院程序性投票失败
+- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — 博通 Q4 大超预期、2027 财年 AI 指引上调至 1250 亿美元；Nscale 暂停 690 亿美元数据中心
+- [数据中心监管](threads/data-center-regulation.md) — Hawley 提出 AI 数据中心暂停法案；NDAA 参议院程序性投票失败；FERC 90 天倒计时进行中
 
 [完整故事线总览 →](threads/index.md)
 

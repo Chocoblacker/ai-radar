@@ -13,13 +13,13 @@
 日报是地基，在此之上持续沉淀故事线、概念卡和预判，目标是看懂事情怎么演变，并尽量提前判断接下来会发生什么。
 
 ## 最新 7 天
+- [2026-12-15（周二）](daily/2026/12/2026-12-15.md) —— Azure 一天两起故障（Storage 恢复、DNS 再倒）；DeepSeek 同名换芯、Gemini agent 免费开放；美股跌超 1% 芯片领跌，Anthropic 今日解禁；荷兰首相游说撤 MATCH Act
 - [2026-12-14（周一）](daily/2026/12/2026-12-14.md) —— Azure Storage 多区域故障拖累 VM/SQL/Key Vault；美国拟给 AI 芯片加定位追踪、MATCH Act 进两院 NDAA 文本；甲骨文盘后财报检验 AI 支出；伊朗称 5 艘油轮霍尔木兹触雷未核实
 - [2026-12-13（周日）](daily/2026/12/2026-12-13.md) —— OpenAI 企业收入落后 Q4 目标 42%；BIS 把背面供电设计软件纳入全球许可；美股周五收盘口径统一、纳指反弹 1.09%；纳斯达克 100 调整 CoreWeave 被剔除
 - [2026-12-12（周六）](daily/2026/12/2026-12-12.md) —— GPT-6.3 Astra 发布、Anthropic 风险评级上调；众议院否决 NDAA 辩论规则；12 月 10 日美股实际大跌 3.13%（昨日日报订正）；油价单日暴跌 6%–8%
 - [2026-12-11（周五）](daily/2026/12/2026-12-11.md) —— Nscale 暂停 690 亿美元 Anthropic 数据中心、美股大跌；英伟达 10-Q 截止前 49 分钟提交、算按时；11 月 CPI 符合预期、核心通胀 5 月来最高
 - [2026-12-10（周四）](daily/2026/12/2026-12-10.md) —— 美联储全票加息 25bp 至 4.00%–4.25%，点阵图指向 2027 年再加至少两次；英伟达 10-Q 截至窗口关闭仍未提交；谷歌 Gemini agent 全球铺开并接入 Claude 与 OpenAI 模型
 - [2026-12-09（周三）](daily/2026/12/2026-12-09.md) —— 微软白皮书呼吁立法封顶最危险 AI 能力；司法部首次在法庭文件指控 Megaspeed 转运芯片；英伟达 10-Q 仍未提交
-- [2026-12-08（周二）](daily/2026/12/2026-12-08.md) —— 美股周一再遭 AI 抛售，Anthropic 跌约 8%、英伟达跌约 6.5%；两家实验室最高层同日谈"限速"；FBI 单独调查 Alice Huang
 
 
 
@@ -27,14 +27,14 @@
 
 ## 🔥 活跃故事线
 
-- [AI 融资潮](threads/ai-funding-wave.md) — 12 月 14 日罗素生效与研报解禁；12 月 15 日约 3.03 亿股解锁；12 月 21 日加入纳斯达克 100
-- [美联储利率路径](threads/fed-rate-path.md) — 欧日加息几成定局、英国方向未定；12 月 17–18 日三大央行决议
-- [中东局势与油价](threads/middle-east-oil.md) — 伊朗称 5 艘油轮霍尔木兹触雷、Reuters 未核实；布伦特周五结算 84.77 美元；比特币守约 4.8 万美元
-- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — 三星 HBM 份额升至 35%、与 SK 海力士差距收窄到 9 个百分点；12 月 17 日美光财报
-- [Agent 安全](threads/agent-security.md) — 仿冒 Anthropic SDK 恶意包偷 key；NemesIIS 升级勒索软件；前安全员工转投立法
-- [AI 出口管制](threads/ai-export-controls.md) — 芯片定位追踪法案获英伟达支持；MATCH Act 进两院 NDAA 文本；12 月 15 日 BIS 新规生效、17 日 Lutnick 作证
-- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — 甲骨文周一盘后财报检验 AI 支出成色；12 月 17 日美光财报
-- [数据中心监管](threads/data-center-regulation.md) — 短期拨款已签署、NDAA 单独搁置；12 月 14 日规则委员会重审；FERC 90 天倒计时进行中
+- [AI 融资潮](threads/ai-funding-wave.md) — Anthropic 12 月 15 日约 3.03 亿股解禁；12 月 21 日加入纳斯达克 100；ClickHouse 估值 250 亿美元
+- [美联储利率路径](threads/fed-rate-path.md) — Musalem 放鹰称春季前还要加息几次；12 月 17–18 日欧英日三大央行决议
+- [中东局势与油价](threads/middle-east-oil.md) — 触雷说法升级、美军否认，布伦特结算 84.78 美元基本收平；比特币跌破 4.7 万美元
+- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — Q3 存储营收占半导体过半；三星据报提前 HBM4E 量产；12 月 17 日美光财报
+- [Agent 安全](threads/agent-security.md) — Vite 后门专偷 AI 编程工具凭证；Etherscan 确认被 NemesIIS 攻陷；多 Agent 审批卡成型
+- [AI 出口管制](threads/ai-export-controls.md) — 荷兰首相游说撤 MATCH Act；BIS 新规今日生效、商务部回应；12 月 17 日 Lutnick 作证
+- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — 美股跌超 1% 芯片领跌；甲骨文财报与 Anthropic 解禁同场检验；12 月 17 日美光财报
+- [数据中心监管](threads/data-center-regulation.md) — NDAA 规则委员会重审结果待出；FERC 90 天倒计时进行中
 
 [完整故事线总览 →](threads/index.md)
 

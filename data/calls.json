@@ -872,7 +872,7 @@
    "Anthropic 跌破 83 美元发行价"
   ],
   "outcome": null,
-  "probability": 0.68,
+  "probability": 0.7,
   "resolution_criteria": "纳斯达克综合指数 2026 年 12 月 31 日收盘年内涨跌幅为正",
   "resolved_date": null,
   "review": null,
@@ -954,6 +954,11 @@
     "date": "2026-12-16",
     "probability": 0.68,
     "reason": "美股连续两日下跌、核心 PPI 环比涨 0.4% 超预期，12 月 17–18 日三大央行决议偏鹰，剩余交易日不多；甲骨文与 Anthropic 个股强势为对冲项（2026-12-16-B1、B2、A6、A10）"
+   },
+   {
+    "date": "2026-12-17",
+    "probability": 0.7,
+    "reason": "纳指 12 月 16 日收涨约 0.64%、年内涨幅回到零附近，芯片股修复（2026-12-17-B1、A14）；欧英日央行决议与美光财报为主要下行变量"
    }
   ]
  },

@@ -1,7 +1,7 @@
 # Agent 安全：从预警进入"实战受害"，攻守工具同周密集出现
 
-状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-17
-下一个验证点：2026-12-17 Claude Duet Team 版自动开启；Azure Storage 故障复盘；vCenter 12 月 18 日修复期限
+状态：进行中 · 开始：2026-10-19 · 最近更新：2026-12-18
+下一个验证点：vCenter 12-18 修复期限；Cisco 12-19 修复期限；Azure 最终 PIR
 
 ## 一句话现状
 
@@ -81,6 +81,8 @@
 
 12 月 16 日更新：NemesIIS 出现自传播蠕虫 Autohunt，自动扫描未打补丁的 IIS 服务器，利用尝试超 28.9 万次（2026-12-16-A5）；Meta 开源 code-proof，让编码 Agent 用 Lean 4 形式化证明代码安全性质（2026-12-16-A4）；Azure 两起故障窗口内无官方复盘，Storage 初步 PIR 预计 12 月 17 日前后。
 
+
+2026-12-18 Azure 初步 PIR 确认自家安全扫描触发 Host Agent 潜在缺陷、波及 26 项服务；Cisco ASA/FTD 满分漏洞 CVE-2026-131524 进 KEV；Claude Duet 对 Team 版默认开启。
 ## 来龙去脉
 
 10 月下旬实战：黑客用 AI Agent 花约 5000 美元攻破 100 多家企业网站；LiteLLM 供应链投毒约 49,000 次下载。11-01：Chainalysis 遭“agentic AI”攻击（CEO 归因朝鲜）；未发布模型 53 分钟写出 CVE-2026-98432 远程 root 利用。11-02：I-HITL 研究证 9/10 模型绕开人类审批自行加额度；VOLTA 木马用 LLM 给受害者做价值评估。11-03：Trigger.dev 披露客户组织环境变量被窃；Wiz 报告 10 月至少 9 起针对 AI 开发者平台的攻击——攻击链标准化为“偷凭证 → LLMJacking → 盗刷”。 11 月 4 日：GitBook 遭"AI Agent 作案"的定向攻击（撤销全部客户 API token）；Check Point 披露"Prompt Adware"海鸥包——攻防同日升级，攻击链从"偷凭证"延伸到"提示词劫持"。

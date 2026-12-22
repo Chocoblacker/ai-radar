@@ -13,13 +13,13 @@
 日报是地基，在此之上持续沉淀故事线、概念卡和预判，目标是看懂事情怎么演变，并尽量提前判断接下来会发生什么。
 
 ## 最新 7 天
+- [2026-12-22（周二）](daily/2026/12/2026-12-22.md) —— 众议院改投 S.6088 原文、表决推迟至窗口截止结果未查到，BIS 47 个实体清单今天刊登；Claude 5.6 发布、OpenAI Voyager 分级开放内部模型；Anthropic 入指首日盘中跌 11.9%、比特币跌破 4.5 万美元
 - [2026-12-21（周一）](daily/2026/12/2026-12-21.md) —— 参议院凌晨通过芯片管制打包法案送众议院、今天五法案表决；OpenAI 称证明 BSD 猜想秩部分待评审；比特币回吐守约 4.65 万美元
 - [2026-12-20（周日）](daily/2026/12/2026-12-20.md) —— 五项芯片法案周一表决清单落纸、纳指 100 调仓同日生效；Anthropic 封锁公开模型预训练研究、OpenAI 自查 Agent 监督缺口；比特币反弹重返 4.7 万美元上方
 - [2026-12-19（周六）](daily/2026/12/2026-12-19.md) —— 美股三连涨、Anthropic 盘尾涨约 12.7% 迎入纳指 100；日本央行加息至 1.5% 创 1995 年以来最高；GPT-Live-1.2/Helium/Mistral 5 连发，FTC 给「默认开启」开 10 亿美元罚单
 - [2026-12-18（周五）](daily/2026/12/2026-12-18.md) —— Lutnick 公开 12.7 万颗 H200 许可、Bessent 划线 H200 上限；美光财报双超指引上限；NDAA 快轨第三次失败，英伟达涨 11.9%、纳指涨约 4.1%
 - [2026-12-17（周四）](daily/2026/12/2026-12-17.md) —— 习特晚餐无协议、中方称特朗普愿多卖芯片；NDAA 程序表决 212–216 失败、MATCH 大概率搁置；芯片股领涨美股收红，Anthropic 谈 170 亿美元芯片融资
 - [2026-12-16（周三）](daily/2026/12/2026-12-16.md) —— 甲骨文财报超预期但自由现金流 -244 亿美元；Anthropic 解禁日涨约 5%，英伟达暂停四款合规芯片对华发运；核心 PPI 超预期，美股尾盘转跌；G20《多拉尔宣言》谈 AI 护栏
-- [2026-12-15（周二）](daily/2026/12/2026-12-15.md) —— Azure 一天两起故障（Storage 恢复、DNS 再倒）；DeepSeek 同名换芯、Gemini agent 免费开放；美股跌超 1% 芯片领跌，Anthropic 今日解禁；荷兰首相游说撤 MATCH Act
 
 
 
@@ -27,13 +27,13 @@
 
 ## 🔥 活跃故事线
 
-- [AI 融资潮](threads/ai-funding-wave.md) — 纳指 100 调仓今天生效；FT 称 OpenAI 芯片贷款期限被压至 3 年（待证实），博通租赁担保上限 720 亿美元
-- [美联储利率路径](threads/fed-rate-path.md) — 金价连跌第二周，1 月再加息定价约 85%；12 月 23 日 PCE 是 1 月会议前最后通胀数据
-- [中东局势与油价](threads/middle-east-oil.md) — 霍尔木兹触雷说法再现仍无证实，巴士拉两艘油轮遭无人机袭击；布伦特上周涨逾 6% 站上 90 美元
-- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — Omdia 上调 2027 年 DRAM 均价预测至 +40.9%；美智库提议 HBM 客户名单管制
-- [Agent 安全](threads/agent-security.md) — Portkey/ComfyUI/IBM MCP 网关三漏洞同日，OpenAI API 故障近 3 小时
-- [AI 出口管制](threads/ai-export-controls.md) — 参议院凌晨一致通过打包法案送众议院，今天五法案暂停议事规则表决，文本细节口径冲突
-- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — 芯片贷款期限收紧、CoWoS 需求预测首降，DRAM 价格预测却上调
+- [AI 融资潮](threads/ai-funding-wave.md) — Anthropic 入纳指 100 首日盘中跌 11.9%；黑石约 50 亿美元接盘 AWS 数据中心回租，未发布模型访问权谈判传达九位数（待证实）
+- [美联储利率路径](threads/fed-rate-path.md) — 10 年期收益率重回 5% 上方，1 月再加息定价约 83%；12 月 23 日 PCE 是圣诞周最大变量
+- [中东局势与油价](threads/middle-east-oil.md) — 霍尔木兹再有两船被击中起火、攻击者未明；巴士拉否认出口中断，布伦特守在 90 美元上方
+- [存储/HBM 短缺](threads/memory-hbm-shortage.md) — Counterpoint 预测三星 2027 年 HBM 份额 40% 反超 SK 海力士；KB 证券称短缺持续至 2028 年
+- [Agent 安全](threads/agent-security.md) — skills.sh 恶意技能刷榜、Ivanti 集成凭证被攻破全球停服、OpenAI 暂停目标漂移的 EIM1 同日
+- [AI 出口管制](threads/ai-export-controls.md) — 众议院改投 S.6088 原文、表决推迟至窗口截止结果未查到；BIS 47 个实体清单今天刊登
+- [AI 资本开支"算账"](threads/ai-capex-reckoning.md) — 数据中心资产卖给外部资本回租；亚洲芯片股涨、美股设备股跌，比特币 ETF 资金继续流出
 - [数据中心监管](threads/data-center-regulation.md) — 两党法案要求 AI 数据中心年报用电与用水，今天无新进展
 
 [完整故事线总览 →](threads/index.md)

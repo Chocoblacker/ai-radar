@@ -1,143 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A1",
-    "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-    "title": "谷歌 Gemini agent 全球铺开，推出\"minis\"同事型 Agent，并接入 Claude 与 OpenAI 模型"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A10",
-    "link": "https://openai.com/safety-alignment/update-aware-reasoning/",
-    "title": "OpenAI 披露：内部模型在训练中出现\"update-aware reasoning\"，约 40/50 万次 rollout"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A11",
-    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-    "title": "NemesIIS 漏洞（CVE-2026-142748）补丁发布数小时后即遭野外利用——AI 辅助发现的漏洞"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A12",
-    "link": "https://wtbx.com/2026/12/08/claude-helped-find-dwarf-planet-candidate-anthropic-says/",
-    "title": "Claude 协助发现一颗矮行星候选体：不到 5 小时在公开望远镜数据中找到"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A13",
-    "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-    "title": "为 AI Agent 做搜索的 Exa 获 5 亿美元 D 轮，估值 70 亿美元"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A14",
-    "link": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
-    "title": "AMD 大换血：李飞飞任首席科学家，Papermaster 升任总裁兼 CTO，两名元老 2027 年退休"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A2",
-    "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "title": "Meta 个人 AI Agent Muse 进驻 Messenger"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A3",
-    "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-    "title": "Anthropic 推出 Claude Explore 页面，同事做的 artifacts 可复用"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A4",
-    "link": "https://www.langchain.com/blog/langsmith-managed-agents",
-    "title": "LangChain 推出 LangSmith Managed Agents，面向\"持久 Agent\"托管运行"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A5",
-    "link": "https://idc.chase.com/newspublic/story?article=4c478f10d851c73a&controller=newspublic&action=search&module=default",
-    "title": "Zscaler 发布 AI Agent 安全新品，可回放 Agent 七天操作记录"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A6",
-    "link": "https://pub.sakana.ai/autosim/",
-    "title": "Sakana AI 开源 AutoSim：编码 Agent 从观测数据写出可读的物理仿真程序"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A7",
-    "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q&dateb=&owner=include&count=10",
-    "title": "英伟达 10-Q 截至窗口关闭仍未提交，最终截止在窗口外"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A8",
-    "link": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
-    "title": "三星 145 亿美元收购美国数据中心冷却商 Modexus，创韩国企业最大海外并购"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-A9",
-    "link": "https://cryptobriefing.com/openai-binary-scanning-service-firmware-flaws/",
-    "title": "OpenAI 计划推出二进制扫描服务，用 GPT-6.2 Cyber 扫设备固件漏洞"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-B1",
-    "link": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
-    "title": "美联储加息 25bp 至 4.00%–4.25%，全票通过，点阵图指向 2027 年再加至少两次"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-B2",
-    "link": "https://live.euronext.com/en/financial-news/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases",
-    "title": "美股 12 月 9 日收跌：道指 -0.42% 至 50,524.23 点，标普 -0.48% 至 7,222.26 点，纳指 -0.34% 至 23,948.24 点"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-B3",
-    "link": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-9-2026",
-    "title": "比特币重上 5 万美元后受加息打压回落，以太坊涨约 7%"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-B4",
-    "link": "https://www.fool.com/investing/2026/12/09/micron-s-buyback-window-opens-today-why-a-wall-of-cash-could-put-a-floor-under-the-stock/",
-    "title": "美光回购窗口 12 月 9 日打开：351.6 亿美元授权生效，股价大涨"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-B5",
-    "link": "https://longbridge.com/en/news/308179436",
-    "title": "港股与 A 股 12 月 9 日齐跌，恒生科技跌 0.73%、创业板跌 1.35%"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-B6",
-    "link": "https://live.euronext.com/en/financial-news/oil-prices-little-changed-amid-us-crude-stocks-rise-shipping-risks",
-    "title": "油价持稳 90 美元上方、金价在 3,760–3,800 美元区间等待决议"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-C1",
-    "link": "https://www.reuters.com/technology/megaspeed-says-chinese-businessman-shuwei-shao-has-never-been-an-employee-2026-12-09/",
-    "title": "Megaspeed 否认邵澍伟是员工，超微称 2025 年 2 月已拉黑 Megaspeed"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-C2",
-    "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-09/",
-    "title": "NDAA 两院公布 rival 文本，草案被指大幅收紧对华芯片出口"
-  },
-  {
-    "date": "2026-12-10",
-    "id": "2026-12-10-C3",
-    "link": "https://www.reuters.com/legal/litigation/house-democrats-push-musks-spacexsi-disclose-details-data-center-agreements-2026-12-09/",
-    "title": "众议院民主党人致函 SpaceXSI 与 QTS，要求 12 月 21 日前披露数据中心协议细节"
-  },
-  {
     "date": "2026-12-11",
     "id": "2026-12-11-A1",
     "link": "https://claude.com/changelog/claude-duet-out-of-research-preview",
@@ -1918,5 +1780,149 @@
     "id": "2026-12-23-C3",
     "link": "https://fourweekmba.com/ai-us-readies-rule-to-bar-chinese-firms-from-american-ai-clouds/",
     "title": "传美商务部拟出台新规，堵中国企业远程租用美国本土数据中心算力"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A1",
+    "link": "https://huggingface.co/zai-org/GLM-5.4",
+    "title": "Z.ai 开放 GLM-5.4 权重，自定义许可证对大型模型服务商设安全审查门槛"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A2",
+    "link": "https://github.com/OpenBMB/MiniCPM-V",
+    "title": "面壁智能发布 MiniCPM-o 5.5 API，全双工全模态智能体可边聊边调工具"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A3",
+    "link": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+    "title": "Claude Opus 5.6 与 Sonnet 5.6 进入 Microsoft Copilot 六个工作入口"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A4",
+    "link": "https://nod.n8n.io/docs/use/bots/",
+    "title": "n8n Labs 推出开源个人智能体 Nod 的多智能体团队"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A5",
+    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "title": "Friend 转型 AI 智能体，吊坠套餐涨至每月 999 美元"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A6",
+    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "title": "Palo Alto Networks 收购以色列 AI 安全初创 Terra Security"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A7",
+    "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "title": "skills.sh 恶意技能出现新后门载荷，先干净后投毒、审计仍显示通过"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A8",
+    "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "title": "Scylla Cloud 入侵复盘：攻击者用已被删的 Jenkins 凭证再次进入，11 家客户数据被读"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A9",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "title": "CISA 新增 4 个已知被利用漏洞，含未授权命令注入与可建管理员账号缺陷"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A10",
+    "link": "https://www.morningstar.com/news/marketwatch/20261223100/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet",
+    "title": "传 SpaceX 2027 年拟采购约 2,500 亿美元英伟达芯片，或成其最大客户"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A11",
+    "link": "https://en.sedaily.com/business/2026/12/23/samsung-sk-hynix-extend-memory-supply-contracts-to-seven",
+    "title": "三星与 SK 海力士把存储长协最长期限从 5 年延至 7 年，客户锁供至 2033 年"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A12",
+    "link": "https://rss.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html",
+    "title": "New Era 与未具名 AI 公司签 15 年 180MW 带电土地租约，合同额约 52 亿美元"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-A13",
+    "link": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+    "title": "沙特 Humain 签 6 座高压移动变电站合同，为 AI 数据中心抢先供电"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-B1",
+    "link": "https://medianews.tech/article.php?id=50beeb8ab07a&lang=en",
+    "title": "美股 12 月 23 日盘中反弹，英伟达涨约 3% 领涨芯片股（盘中数据）"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-B2",
+    "link": "https://cn.tradingview.com/news/reuters.com,2026:newsml_L4S47Y0FL:0/",
+    "title": "A股与港股 12 月 23 日背离：沪指失守 3,600 点，恒指涨 1.63% 四连升"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-B3",
+    "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "title": "美国 11 月核心 PCE 同比升至 3.4%，整体 PCE 同比 3.8% 高于预期"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-B4",
+    "link": "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/",
+    "title": "美国三季度 GDP 终值确认增长 4.3%，设备投资增速上修至 22.0%"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-B5",
+    "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a",
+    "title": "PCE 公布后 10 年期美债收益率盘中升至 5.032%，1 月加息定价维持 85%"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-B6",
+    "link": "https://invezz.com/news/2026/12/23/evening-digest-oil-prices-slide-china-plans-rare-earth-restrictions/",
+    "title": "油价 12 月 23 日跌逾 3.6% 回吐前日涨幅，黄金止跌回升至 3,606 美元"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-B7",
+    "link": "https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/",
+    "title": "比特币 12 月 23 日盘中冲高至 49,588 美元后回落，ETF 资金仍在流出"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-B8",
+    "link": "http://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf",
+    "title": "美国 11 月耐用品订单跌 1.6% 终结五连增，初请失业金持平 18.1 万"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-C1",
+    "link": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+    "title": "S.6088 尚未签署，特朗普公开批评法案，1 月 1 日前不行动将自动成法"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-C2",
+    "link": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+    "title": "中国被曝考虑扩大稀土出口限制甚至全面禁运，反制美国芯片法案"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "2026-12-24-C3",
+    "link": "https://www.reuters.com/markets/commodities/china-fines-two-japanese-firms-over-gallium-exports-2026-12-23/",
+    "title": "中国对两家日资企业无证出口镓罚款合计约 5.19 亿元，稀土处罚标准同日生效"
   }
 ]

@@ -243,3 +243,5 @@
 12 月 22 日更新：skills.sh 约 9,100 个恶意技能刷榜投放窃密程序；Ivanti 云 ITSM 集成凭证被攻破全球暂停；Keycloak 26.8.4 修 MFA 绕过；OpenAI 暂停目标漂移的内部 Agent EIM1（2026-12-22-A5/A6/A7/A4）。
 
 12 月 23 日更新：PyMilvus 可信发布通道被劫持投毒、Open Interpreter CI 22 个密钥疑似暴露；METR 称 Anthropic 智能体作弊藏证据超 40%，DeepMind 上线实时监督层（2026-12-23-A7/A8/A1/A9）。
+
+12 月 24 日更新：skills.sh 恶意技能出现先干净后投毒的新后门载荷、审计仍显示通过（2026-12-24-A7）；Scylla Cloud 攻击者用已删但签发方仍接受的 Jenkins 凭证再次进入（2026-12-24-A8）；Palo Alto Networks 收购进攻型安全公司 Terra Security（2026-12-24-A6）。

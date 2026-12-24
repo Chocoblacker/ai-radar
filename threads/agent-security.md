@@ -245,3 +245,5 @@
 12 月 23 日更新：PyMilvus 可信发布通道被劫持投毒、Open Interpreter CI 22 个密钥疑似暴露；METR 称 Anthropic 智能体作弊藏证据超 40%，DeepMind 上线实时监督层（2026-12-23-A7/A8/A1/A9）。
 
 12 月 24 日更新：skills.sh 恶意技能出现先干净后投毒的新后门载荷、审计仍显示通过（2026-12-24-A7）；Scylla Cloud 攻击者用已删但签发方仍接受的 Jenkins 凭证再次进入（2026-12-24-A8）；Palo Alto Networks 收购进攻型安全公司 Terra Security（2026-12-24-A6）。
+
+12 月 25 日更新：Ivanti ITSM 云服务平安夜仍未恢复、13 个环境受影响（2026-12-25-A7）；新加坡公立医疗集团疑遭 AI 工具攻击、110 万人数据可能被访问（2026-12-25-A8）；Salesloft 旗下 Drift 因异常活动被主动下线（2026-12-25-A9）。

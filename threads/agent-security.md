@@ -249,3 +249,5 @@
 12 月 25 日更新：Ivanti ITSM 云服务平安夜仍未恢复、13 个环境受影响（2026-12-25-A7）；新加坡公立医疗集团疑遭 AI 工具攻击、110 万人数据可能被访问（2026-12-25-A8）；Salesloft 旗下 Drift 因异常活动被主动下线（2026-12-25-A9）。
 
 12 月 26 日更新：AdalFlow 的 PyPI 包被投毒、9 个恶意版本连发（2026-12-26-A7）；韩国海关疑遭 AI 攻击、约 86 万人数据可能外泄（A8）；Orlando Health 防御 ARTEX 第 5 天未全恢复（A9）；PointClickCare 圣诞节全线宕机主动下线（A10）；Ivanti 与 Drift 仍未恢复、无恢复日期（A11）。
+
+12 月 27 日更新：Blackboard 因安全事件全球下线 LMS（2026-12-27-A5）；Mistral 多个 API 部分中断逾 18 小时（A6）；PointClickCare 确认安全事件并分阶段恢复（A7）；Orlando Health 称 ARTEX 攻击已被遏制（A8）；Ivanti 与 Drift 窗口内无新进展。

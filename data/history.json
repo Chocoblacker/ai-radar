@@ -1,131 +1,5 @@
 [
   {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A1",
-    "link": "https://finance.sina.cn/stock/estate/2026-12-13/detail-inkcyuci3537461.d.html",
-    "title": "MiniMax 在自家订阅里卖对手模型：M Plan 接入自部署 DeepSeek Flash"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A2",
-    "link": "https://speculate.com/news/anthropic-boss-dario-amodei-takes-aim-nvidias-jensen-huang-212",
-    "title": "Amodei 在《60 分钟》点名芯片与软件出身者「不懂 AI 系统本质」，微软 Suleyman 回应要谦逊"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A3",
-    "link": "https://www.digitaltrends.com/computing/ex-openai-and-anthropic-researchers-join-forces-to-push-for-stricter-ai-regulation/",
-    "title": "前 Anthropic/OpenAI 安全员工转投立法，推动加州 SB 27 限制前沿研发算力"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A4",
-    "link": "https://www.geeky-gadgets.com/anthropic-claude-duet-shopping-test/",
-    "title": "Claude Duet 购物实测：单笔上限 1000 美元、逐笔批准，与支付文档口径不一致"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A5",
-    "link": "https://azure.status.microsoft/status/",
-    "title": "Azure Storage 多区域故障，VM、SQL、Key Vault 等依赖服务连带受影响"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A6",
-    "link": "https://github.com/advisories/GHSA-qxxf-4692-6m35",
-    "title": "仿冒 Anthropic SDK 的 PyPI 恶意包被发 critical 告警，专偷 API key 与 SSH 密钥"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A7",
-    "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-    "title": "NemesIIS 利用升级为勒索软件：Sorry 勒索加密未打补丁的 Exchange 服务器"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A8",
-    "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-    "title": "GitHub Copilot 决策模型进入 public preview，供 Agent 做结构化判断"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A9",
-    "link": "https://www.ithome.com/1/041/172.htm",
-    "title": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A10",
-    "link": "https://www.koreajoongangdaily.com/business/samsung-narrows-gap-with-sk-hynix-in-hbm-market-in-q3-data/13020139",
-    "title": "三星 HBM 份额升至 35%，与 SK 海力士差距从 33 个百分点收窄到 9 个"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A11",
-    "link": "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions",
-    "title": "三星拟向韩国 AI 芯片初创 Rebellions 投资约 2 亿美元，估值 5 万亿韩元"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-A12",
-    "link": "https://en.cryptonomist.ch/2026/12/13/baidu-nvidia-b300-gpus/",
-    "title": "被删 GitHub 帖子显示百度或用约 6,144 块英伟达 B300 训练 ERNIE，地点未证实"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-B1",
-    "link": "https://www.barrons.com/articles/stock-futures-sunday-trading-4ad67214",
-    "title": "甲骨文周一盘后财报成 AI 支出成色的第一道检验"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-B2",
-    "link": "https://cryptonews.mobile/news/bitcoin-holds-48000-fear-index-stays-seven",
-    "title": "比特币周日守住约 4.8 万美元，ETF 周度资金流六周来首次转正"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-B3",
-    "link": "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515",
-    "title": "本周三大央行接力：欧日加息几成定局，英国分歧最大"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-B4",
-    "link": "https://finance.sina.cn/2026-12-13/detail-inkczetc3431109.d.html",
-    "title": "中国 11 月活动数据周二公布，消费预期仍弱"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-B5",
-    "link": "https://tw.tradingview.com/news/gelonghui:c2e0fa01facdf:0/",
-    "title": "深市四大指数周一样本调整生效，调入偏科技制造"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-B6",
-    "link": "https://t.media/3284858",
-    "title": "台湾四大晶圆代工厂 11 月营收同比增 61%，AI 需求外溢到成熟制程"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-C1",
-    "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
-    "title": "美国拟给高端 AI 芯片加定位追踪，英伟达由反对转为支持行业统一防转运"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-C2",
-    "link": "https://briefedus.com/news/ndaa-5f792324",
-    "title": "MATCH Act 已进入两院 NDAA 文本，盟友设备商面临对华限售与维修许可压力"
-  },
-  {
-    "date": "2026-12-14",
-    "id": "2026-12-14-C3",
-    "link": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
-    "title": "伊朗称 5 艘油轮在霍尔木兹海峡触雷起火，Reuters 无法独立核实"
-  },
-  {
     "date": "2026-12-15",
     "id": "2026-12-15-A1",
     "link": "https://api-docs.deepseek.com/zh-cn/updates",
@@ -1894,5 +1768,125 @@
     "id": "2026-12-27-C3",
     "link": "https://www.ajupress.com/view/20261226080108784",
     "title": "台检方称 7 年办 60 多起涉芯片技术案件，NYT 调查细节待证实"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A1",
+    "link": "https://tradersunion.com/news/companies/show/4873246-eu-frontier-ai-models-funding/",
+    "title": "欧盟 Europa 开源模型已在欧洲超算训练，规模逾 4000 亿参数、覆盖 24 种官方语言"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A2",
+    "link": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "title": "蚂蚁 inclusionAI 发布 Uni-Merge：10 个专家模型免训练合并为一个 Qwen4-35B-A3B"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A3",
+    "link": "https://news.mydrivers.com/1/1176/1176345.htm",
+    "title": "DeepSeek Harness 约 9 小时连发 3 个版本，市场猜测旗舰 V4.1 Pro 临近"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A4",
+    "link": "https://huggingface.co/microsoft/MoGe-4D",
+    "title": "微软 MoGe-4D 权重上架 Hugging Face：视频转动态 3D，代码未放、禁商用"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A5",
+    "link": "https://aicoder.com/news/news-20261228-google-ai-studio-deploy-from-any-coding-agent-free-logan-kilpatrick",
+    "title": "Google 将允许 Codex、Claude Code 等第三方编程 Agent 免费部署到 AI Studio"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A6",
+    "link": "https://fastapi.tiangolo.com/release-notes/",
+    "title": "FastAPI 0.169.0 内置 MCP 支持，app.mcp() 一行把应用变 Agent 工具服务器"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A7",
+    "link": "https://ysk.hk/en/news/2699/singapore-police-force-and-cyber-security-agency-27-december-joint-advisory-says-recent-data-breaches-involved-ai-tools-including-agentic-offensive-frameworks-investigations-found-",
+    "title": "新加坡警方与网安局确认近期数据泄露使用了 AI 智能体攻击框架 ARTEX"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A8",
+    "link": "https://asiaone.com/digital/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+    "title": "AI 辅助攻击波及中国 50 多家第三方支付公司，一家损失数百万元"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A9",
+    "link": "https://theinjection.dev/items/ecc-mcp-health-check-command-injection/",
+    "title": "ECC 技能包 CVE 公开：MCP 服务器名可注入 Shell 命令，修复版 9 月已出"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A10",
+    "link": "https://status.mistral.ai/incidents/2ec0fb3d-a4ea-4184-9d28-85d82cf1f413",
+    "title": "Mistral API 中断已恢复，持续约 1 天"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A11",
+    "link": "https://news.skhynix.com/en/mass-production-hbm4e/",
+    "title": "SK海力士提前量产 8 层 32GB HBM4E，先供客户认证"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A12",
+    "link": "https://www.ijiwei.com/n/1161935",
+    "title": "北京移动千卡级「京芯」智算中心首月满载，摩尔线程 MTT S5000 为底座"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-A13",
+    "link": "https://businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12",
+    "title": "红杉老将 Michael Moritz 警告 2027 年 AI 融资将收紧、烧钱型 neolab 会逐步倒下"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-B1",
+    "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+    "title": "中国 1—11 月规上工业利润增 14.8%，电子行业利润翻倍拉动 10 个百分点"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-B2",
+    "link": "https://finnhub.io/?q=%22BTC%22",
+    "title": "比特币周日晚逼近 5 万美元后回落，北京 12 月 28 日 04:55 报 49855 美元"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-B3",
+    "link": "https://cryptonews.com/news/bybit-freezes-coinbase-exploit-usdc/",
+    "title": "Coinbase 盗窃案约 60.4 万 USDC 据报在 Bybit 被冻结，疑有事前测试提款"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-B4",
+    "link": "https://en.theblockbeats.news/flash/384920",
+    "title": "美联储 1 月再加息概率约 85%，本周纪要成年末最大宏观变量"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-B5",
+    "link": "https://www.goldstockus.com/post/gold-holds-at-3637-ahead-of-tonights-reopen-and-fed-minutes-december-27-2026",
+    "title": "油金汇周日无新成交，金约 3637 美元、美元指数约 106.06"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-C1",
+    "link": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+    "title": "白宫假期短信警告共和党议员芯片法案使中国攻台「不可避免」，S.6088 仍未签署"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "2026-12-28-C2",
+    "link": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+    "title": "中国商务部完成两项对美贸易壁垒调查，暂不公布结论"
   }
 ]

@@ -251,3 +251,5 @@
 12 月 26 日更新：AdalFlow 的 PyPI 包被投毒、9 个恶意版本连发（2026-12-26-A7）；韩国海关疑遭 AI 攻击、约 86 万人数据可能外泄（A8）；Orlando Health 防御 ARTEX 第 5 天未全恢复（A9）；PointClickCare 圣诞节全线宕机主动下线（A10）；Ivanti 与 Drift 仍未恢复、无恢复日期（A11）。
 
 12 月 27 日更新：Blackboard 因安全事件全球下线 LMS（2026-12-27-A5）；Mistral 多个 API 部分中断逾 18 小时（A6）；PointClickCare 确认安全事件并分阶段恢复（A7）；Orlando Health 称 ARTEX 攻击已被遏制（A8）；Ivanti 与 Drift 窗口内无新进展。
+
+12 月 28 日更新：新加坡警方与网安局确认近期泄露使用了 ARTEX 等智能体攻击框架（2026-12-28-A7）；中国 50 多家第三方支付公司据报遭 AI 辅助攻击、清算账户被操纵（A8，待证实）；ECC 技能包 MCP 服务器名命令注入 CVE-2026-160584 公开（A9）；Mistral API 中断约 1 天后恢复（A10）。

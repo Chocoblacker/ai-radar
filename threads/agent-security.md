@@ -253,3 +253,5 @@
 12 月 27 日更新：Blackboard 因安全事件全球下线 LMS（2026-12-27-A5）；Mistral 多个 API 部分中断逾 18 小时（A6）；PointClickCare 确认安全事件并分阶段恢复（A7）；Orlando Health 称 ARTEX 攻击已被遏制（A8）；Ivanti 与 Drift 窗口内无新进展。
 
 12 月 28 日更新：新加坡警方与网安局确认近期泄露使用了 ARTEX 等智能体攻击框架（2026-12-28-A7）；中国 50 多家第三方支付公司据报遭 AI 辅助攻击、清算账户被操纵（A8，待证实）；ECC 技能包 MCP 服务器名命令注入 CVE-2026-160584 公开（A9）；Mistral API 中断约 1 天后恢复（A10）。
+
+12 月 29 日更新：Mistral 确认 Vibe 沙箱遭入侵、要求轮换密钥（2026-12-29-A7）；HaloPSA「Halo2Shell」无登录漏洞链已被在野利用（A8）；Blackboard 全球 LMS 基本恢复（A9）。

@@ -1,113 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "id": "2026-12-15-A1",
-    "link": "https://api-docs.deepseek.com/zh-cn/updates",
-    "title": "DeepSeek 同名同价换芯：V4.1-Flash-1214 上线，API 名与价格不变"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-A2",
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-    "title": "Google 推出免费版 Gemini agent：四国先行，单一连续对话主动干活"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-A3",
-    "link": "https://mediarelease.co/us/mr03802-motorway-handles-30-of-seller-conversations-autonomously-with-elevenag-14122026.html",
-    "title": "ElevenLabs 驻场工程师不到五周把语音客服 agent 送上生产，自主处理最高 30% 对话"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-A4",
-    "link": "https://www.businesswire.com/news/home/20261214122903/en/ClickHouse-Raises-$500-Million-Series-E-Led-by-Goldman-Sachs-to-Unify-the-Enterprise-Data-Stack-for-the-Agentic-AI-Era",
-    "title": "ClickHouse 融资 5 亿美元、估值 250 亿美元，Palo Alto Networks CEO 入董事会"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-A5",
-    "link": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/",
-    "title": "Anthropic 解禁前夜股价先跌后涨：3.03 亿股今日可售，承销商首发评级"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-A6",
-    "link": "https://github.com/browser-use/factory",
-    "title": "多 Agent「组队干活」同日两路：Browser Use 开源 Open Factory，字节 TRAE 上线 Agent Team"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-A7",
-    "link": "https://azure.status.microsoft/status/history/",
-    "title": "Azure 一天两起故障：Storage 11 小时后恢复、根因指向内存损坏，西欧 DNS 再倒 5 小时"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-A8",
-    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-    "title": "Vite 漏洞被武器化：后门专偷 Claude Code / Codex 等 AI 编程工具凭证"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-A9",
-    "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
-    "title": "Etherscan 确认服务器被 NemesIIS 等微软漏洞攻陷，正在轮换密钥"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-A10",
-    "link": "https://www.morningstar.com/news/business-wire/20261214266497/omdia-global-semiconductor-revenue-forecast-to-reach-19-trillion-in-2026",
-    "title": "Omdia：Q3 全球半导体营收 5,212 亿美元创纪录，存储占比过半"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-A11",
-    "link": "https://en.sedaily.com/business/2026/12/14/samsung-to-begin-worlds-first-hbm4e-mass-production-in-march",
-    "title": "三星据报把 HBM4E 量产提前至 2027 年 3 月，对准 Vera Rubin Ultra"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-B1",
-    "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605",
-    "title": "美股周一高开低走、三大指数跌超 1%，Musalem 放鹰称春季前还要加息几次"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-B2",
-    "link": "https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10",
-    "title": "油价周一基本收平：布伦特 84.78 美元，沙特自报产量大降与 OPEC 下调需求预期"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-B3",
-    "link": "https://news.cnyes.com/news/id/6692742",
-    "title": "A 股缩量微涨、科创50 独跌；港股科技大涨，两地科技方向背离"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-B4",
-    "link": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
-    "title": "比特币跌破 4.7 万美元，Strategy 小额增持但优先回购优先股"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-C1",
-    "link": "https://chipdispatch.com/articles/90-odds-dutch-pm-takes-match-act-fight-to-trump-at-g20",
-    "title": "荷兰首相 G20 当面游说特朗普撤下 MATCH Act，中国商务部回应 BIS 新规"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-C2",
-    "link": "https://www.ajot.com/news/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit",
-    "title": "G20 迈阿密开幕，习近平与特朗普关税立场针锋相对，周二晚餐谈休战延长"
-  },
-  {
-    "date": "2026-12-15",
-    "id": "2026-12-15-C3",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
-    "title": "霍尔木兹触雷说法再升级：伊朗称又有油轮触雷，美军否认，油价仅温和反弹"
-  },
-  {
     "date": "2026-12-16",
     "id": "2026-12-16-A1",
     "link": "https://openai.com/index/meet-skydive/",
@@ -1888,5 +1780,143 @@
     "id": "2026-12-28-C2",
     "link": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
     "title": "中国商务部完成两项对美贸易壁垒调查，暂不公布结论"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A1",
+    "link": "http://www3.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+    "title": "中国《人工智能法（草案）》初次审议：6 章 81 条，分级分类动态监管"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A2",
+    "link": "https://ifai.io/en/news/tencent-hypa-scales-digital-agents-to-robots",
+    "title": "腾讯混元发布物理世界智能体 Hypa：复用编程 Agent 框架操控机器人"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A3",
+    "link": "https://news.pedaily.cn/202612/573769.shtml",
+    "title": "原力灵机开源 5B 机器人基础模型 DM1-Flash，单张 RTX 4090 可跑"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A4",
+    "link": "https://huggingface.co/sand-ai/MAGI-2",
+    "title": "Sand AI 开放 482B 音视频模型 MAGI-2 权重，商用需另行授权"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A5",
+    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+    "title": "AWS 详解 Bedrock Managed Agents for OpenAI：Codex harness 由 Bedrock 托管、工具留在客户算力"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A6",
+    "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+    "title": "Qwen Code 0.33.1 发布：单文件 CLI 构建脚本与加密备份，Web Shell 可调用本地 Codex"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A7",
+    "link": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+    "title": "Mistral 确认 Vibe 沙箱遭入侵：11 月 3–4 日创建的沙箱可能暴露代码与密钥"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A8",
+    "link": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+    "title": "HaloPSA「Halo2Shell」无登录漏洞链已被在野利用，自托管须下线打补丁"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A9",
+    "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+    "title": "Blackboard 全球 LMS 基本恢复，少数受安全事件影响客户除外"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A10",
+    "link": "https://www.larsentoubro.com/pressreleases/2026/2026-12-28-lts-vyomaai-unveils-ltn-compute-ltn-with-nvidia",
+    "title": "英伟达作创始投资者，L&T 在印度推吉瓦级 AI 工厂平台 LTN Compute"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A11",
+    "link": "https://www.munters.com/en-gb/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7",
+    "title": "Munters 获 47 亿瑞典克朗数据中心冷却纪录订单，2028–2029 年交付"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A12",
+    "link": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+    "title": "Epoch AI 估算：2027 年二季度英伟达 AI 芯片或占全球 EUV 产能 8%–9%"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A13",
+    "link": "https://www.ctee.com.tw/news/20261228701006-430201",
+    "title": "华邦电披露部分信息系统遭未授权存取，是否外泄仍在调查"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-A14",
+    "link": "https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/",
+    "title": "TIM 取消董事会审议，意大利或放弃欧盟 AI 超级工厂竞标"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-B1",
+    "link": "https://wtbx.com/2026/12/28/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite/",
+    "title": "美股周一收跌但大幅收窄：纳指跌 0.55%，稀土股逆势大涨"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-B2",
+    "link": "https://www.jiemian.com/article/15495877.html",
+    "title": "亚洲周一普跌：恒生科技跌 3.48%、Kospi 跌 2.05%，A股缩量微跌"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-B3",
+    "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+    "title": "日本央行 12 月意见摘要：弱日元推升通胀成加息至 1.5% 主因"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-B4",
+    "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844",
+    "title": "油价冲高回落收跌：布伦特结算 90.15 美元、WTI 跌破 80 美元"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-B5",
+    "link": "https://www.morningstar.com/news/dow-jones/202612283904/comex-gold-settles-118-lower-at-358820-data-talk",
+    "title": "金价跌破 3600 美元、美元指数站上 106：避险进了美元而非黄金"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-B6",
+    "link": "https://www.morningstar.com/news/dow-jones/202612282959/crypto-stocks-lower-amid-fears-from-chips-bill",
+    "title": "比特币回落至约 4.86 万美元，加密股跌约 4%，圣诞反弹消退"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-C1",
+    "link": "https://www.usatoday.com/story/news/politics/2026/12/27/trump-ai-chip-export-bill-law-china/93373715007/",
+    "title": "特朗普改口不签 S.6088 但让其无签名成法，毛宁警告必将坚决反制"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-C2",
+    "link": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
+    "title": "五角大楼将长鑫存储移出「中国军事企业」清单，保留重新列入权利"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29-C3",
+    "link": "https://www.tbsnews.net/worldbiz/usa/trump-calls-taiwan-part-china-social-media-post-1645101",
+    "title": "台湾外事部门回应特朗普「China (Taiwan!)」说法，强调「台湾就是台湾」"
   }
 ]

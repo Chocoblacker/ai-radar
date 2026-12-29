@@ -1,143 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A1",
-    "link": "https://openai.com/index/meet-skydive/",
-    "title": "OpenAI 发布 Skydive：语音实时操控 Mac，官方称响应快 17–26 倍"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A2",
-    "link": "https://sakana.ai/sakana-code-release/",
-    "title": "Sakana AI 开源编码 Agent Sakana Code，同步发布多模型调度模型 Fugu Max v2"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A3",
-    "link": "https://github.com/MiniMax-AI/OpenAgentCore",
-    "title": "MiniMax 开源 OpenAgentCore：可自托管的 Managed Agents 运行时，一天连发三版"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A4",
-    "link": "https://research.meta.ai/blog/code-proof-for-everybody",
-    "title": "Meta 开源 code-proof：让编码 Agent 用 Lean 4 数学证明代码安全性质"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A5",
-    "link": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-    "title": "NemesIIS 出现自传播蠕虫 Autohunt，自动扫描未打补丁的 IIS 服务器"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A6",
-    "link": "https://www.barrons.com/articles/anthropic-stock-ai-trade-85387840",
-    "title": "Anthropic 3.03 亿股解禁日不跌反涨约 5%，盘中创上市后新高"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A7",
-    "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "title": "Perplexity 新一轮融资估值 350 亿美元，英伟达参与出资"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A8",
-    "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-    "title": "AI 安全与编排两笔大额融资：Irregular 2 亿美元、All Purpose 成立四个月估值逾 10 亿美元"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A9",
-    "link": "https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company",
-    "title": "Cloudflare 与一家未具名美国 AI 公司签七年超 86 亿美元协议，79 亿美元买 CPU 算力"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A10",
-    "link": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/",
-    "title": "甲骨文财报超预期：云基础设施收入增 146%，单季资本开支 308 亿美元、自由现金流 -244 亿美元"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A11",
-    "link": "https://news.jnwb.net/rgzn/202612/9546.html",
-    "title": "海光信息发布深算四号 DCU-4G：288GB 显存、7.2TB/s 带宽，仍处客户送样阶段"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A12",
-    "link": "https://finance.biggo.com/news/f60ad20c-664e-4912-a8c9-5b965927e921",
-    "title": "美光 12 月 17 日财报前目标价密集下调，现货价跌、合约价未跌"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-A13",
-    "link": "https://finnhub.io/?q=%22NVDA%22",
-    "title": "芯片股分化：英伟达临近收盘跌约 3% 再创年内新低，博通、美光逆势收红"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-B1",
-    "link": "https://fundspec.ai/today/2026-12-15",
-    "title": "美股周二高开低走、临近收盘三大指数全线下跌，甲骨文与 Anthropic 逆势大涨"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-B2",
-    "link": "https://bankingjournal.aba.com/2026/12/aba-databank-falling-energy-costs-drive-decline-in-producer-prices/",
-    "title": "美国 11 月 PPI 环比降 0.1% 但核心涨 0.4%，为预期两倍"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-B3",
-    "link": "http://fund.cnfol.com/jijindongtai/20261215/32446886.shtml",
-    "title": "中国 11 月数据全面弱于预期：工业增 4.6%、零售增 0.5%、投资降 8.9%"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-B4",
-    "link": "https://finance.sina.cn/2026-12-15/detail-inkefhii4347422.d.html",
-    "title": "A股缩量分化、科创50涨 0.8% 领跑，港股科技跌 1%"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-B5",
-    "link": "https://cryptonews.mobile/news/bitcoin-etf-outflows-289m-btc-falls-44545",
-    "title": "比特币跌破 4.4 万美元后反弹，现货 ETF 连续三日净流出"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-B6",
-    "link": "https://beta.financialjuice.com/news/1yaT7o/brent-crude-futures-settle-at-83-17-a-barrel-down-1-61-1-9",
-    "title": "油价跌至四个月低位：布伦特结算 83.17 美元，金价涨逾 1%"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-B7",
-    "link": "https://chipdispatch.com/articles/99-done-sk-hynix-s-20-trillion-won-buyback-nears-its-end",
-    "title": "SK 海力士 20 万亿韩元回购接近尾声，韩股芯片权重股领跌"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-C1",
-    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "title": "英伟达暂停向中国交付四款合规 AI 芯片，并取消 RTX Pro 5500 的 12 月小批量出货"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-C2",
-    "link": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
-    "title": "G20 通过《多拉尔宣言》谈 AI 护栏与霍尔木兹通航，习特晚餐结果未至"
-  },
-  {
-    "date": "2026-12-16",
-    "id": "2026-12-16-C3",
-    "link": "https://rules.house.gov/bill/119/NDAA-FY-27",
-    "title": "MATCH Act 随 NDAA 新规则复活，BIS 背面供电设计软件全球许可令同日生效"
-  },
-  {
     "date": "2026-12-17",
     "id": "2026-12-17-A1",
     "link": "https://www.atlasnote.ai/en/brief/2026-12-16-daily",
@@ -1918,5 +1780,143 @@
     "id": "2026-12-29-C3",
     "link": "https://www.tbsnews.net/worldbiz/usa/trump-calls-taiwan-part-china-social-media-post-1645101",
     "title": "台湾外事部门回应特朗普「China (Taiwan!)」说法，强调「台湾就是台湾」"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A1",
+    "link": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+    "title": "字节跳动推出 SeedWorld 世界模型：可编程控制空间、运动与事件逻辑"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A2",
+    "link": "https://www.ithome.com/1/049/102.htm",
+    "title": "智元 NORA 超拟人机器人概念版首发，商用版预计 2027 年"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A3",
+    "link": "https://aitamer.news/posts/opencode-2-7-0-code-mode-api-permissions-webfetch-removed/",
+    "title": "OpenCode v2.7.0 发布：联网抓取并入 Code Mode，新增 opencode_api 权限"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A4",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "title": "Google 披露 Gemini 4 代码被窃，Alphabet 向 SEC 报重大网络安全事件"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A5",
+    "link": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+    "title": "PaperCut 修复版如期发布：修 7 个漏洞，攻击者曾串联至多 4 个打 RCE"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A6",
+    "link": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+    "title": "Anthropic 撤下 Claude 桌面端未披露的设备指纹测试，称数据正在删除"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A7",
+    "link": "https://gofastmcp.com/docs/changelog",
+    "title": "FastMCP 4.2.12 修 OAuth refresh token 可能发往错误授权服务器"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A8",
+    "link": "https://www.dramx.com/News/AI/20261229-41710.html",
+    "title": "摩尔线程发布 S6000 与十万卡集群方案，称已打通全链条国产化"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A9",
+    "link": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+    "title": "Reuters：Google TPU 明年产量或与英伟达大体相当，Meta 租下大部分 2027 年产能"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A10",
+    "link": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027",
+    "title": "台积电 2027 年资本开支据报达创纪录 800 亿美元，官方未确认"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A11",
+    "link": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/0001628280-26-081321-index.htm",
+    "title": "TeraWulf 完成 52.5 亿美元债券发行，为 Anthropic 租用的数据中心融资"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A12",
+    "link": "https://www.thehindubusinessline.com/info-tech/ant-group-founded-ai-firm-robbyantraises-840-million-in-funding-round/article71867858.ece",
+    "title": "蚂蚁旗下 Robbyant 完成 60 亿元 A 轮，投向具身原生基础模型"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A13",
+    "link": "https://www.plainid.com/news/entrust-acquires-plainid-to-build-the-agentic-trust-layer/",
+    "title": "Entrust 收购 PlainID，把实时授权做成企业 AI Agent 的「信任层」"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-A14",
+    "link": "https://theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "title": "英国招聘巨头 Reed 称 AI 正在「吞噬」入门岗位，毕业生广告四年降近八成"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-B1",
+    "link": "https://ktwb.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/",
+    "title": "美股连续第二日收跌：纳指跌 0.66%，AI 交易与收益率上升压制科技巨头"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-B2",
+    "link": "https://businessnews.com.my/asian-markets-kospi-nikkei-europe-flat-dec-29/",
+    "title": "亚洲芯片股反弹：台股涨 2.39% 领涨，日韩收复前日跌幅"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-B3",
+    "link": "https://en.infomaxai.com/news/articleView.html?idxno=155108",
+    "title": "A股港股小幅收涨，人民币中间价创 2022 年 7 月以来最强"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-B4",
+    "link": "https://cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+    "title": "10 年期美债收益率冲上 5.10%，市场押注 1 月再加息、静候 FOMC 纪要"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-B5",
+    "link": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba",
+    "title": "油价冲高回落收跌，金价连跌两日"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-B6",
+    "link": "https://finnhub.io/?q=%22BTC%22",
+    "title": "比特币跌回 4.8 万美元下方，ETF 面临首个年度净流出"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-C1",
+    "link": "https://investing.com/news/world-news/italy-drops-eu-ai-data-center-bid-amid-demand-concerns--bloomberg-93CH-5106341",
+    "title": "意大利退出欧盟 AI 超级工厂竞标，葡西联合体赶在截止前定稿"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-C2",
+    "link": "https://www.cnmdnews.com/index.php/2026/12/29/cnmd-20261229-59/?lang=en",
+    "title": "中国腿式机器人出口管制 12 月 29 日正式生效，许可制覆盖整机、关节与软件"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30-C3",
+    "link": "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm",
+    "title": "三星、SK 海力士在华工厂美国设备许可 12 月 31 日到期，未见 2027 年续批"
   }
 ]

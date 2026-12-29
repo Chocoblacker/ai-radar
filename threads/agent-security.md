@@ -255,3 +255,5 @@
 12 月 28 日更新：新加坡警方与网安局确认近期泄露使用了 ARTEX 等智能体攻击框架（2026-12-28-A7）；中国 50 多家第三方支付公司据报遭 AI 辅助攻击、清算账户被操纵（A8，待证实）；ECC 技能包 MCP 服务器名命令注入 CVE-2026-160584 公开（A9）；Mistral API 中断约 1 天后恢复（A10）。
 
 12 月 29 日更新：Mistral 确认 Vibe 沙箱遭入侵、要求轮换密钥（2026-12-29-A7）；HaloPSA「Halo2Shell」无登录漏洞链已被在野利用（A8）；Blackboard 全球 LMS 基本恢复（A9）。
+
+12 月 30 日更新：Google 披露 Gemini 4 代码在圣诞期间被窃、Alphabet 向 SEC 报重大网络安全事件（2026-12-30-A4）；PaperCut 修复版发布修 7 个漏洞（A5）；Anthropic 撤下未披露设备指纹测试（A6）；FastMCP 修 OAuth token 绑定（A7）。

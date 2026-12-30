@@ -257,3 +257,5 @@
 12 月 29 日更新：Mistral 确认 Vibe 沙箱遭入侵、要求轮换密钥（2026-12-29-A7）；HaloPSA「Halo2Shell」无登录漏洞链已被在野利用（A8）；Blackboard 全球 LMS 基本恢复（A9）。
 
 12 月 30 日更新：Google 披露 Gemini 4 代码在圣诞期间被窃、Alphabet 向 SEC 报重大网络安全事件（2026-12-30-A4）；PaperCut 修复版发布修 7 个漏洞（A5）；Anthropic 撤下未披露设备指纹测试（A6）；FastMCP 修 OAuth token 绑定（A7）。
+
+12 月 31 日更新：SpaceX 被曝秘密蒸馏 Anthropic 模型训练 Grok（2026-12-31-A1，待证实）；Anthropic 称同期遭类似入侵尝试但未遂（A2，待证实）；字节 UI-TARS MCP 服务器 CVSS 10.0 漏洞已被利用、npm 无修复版（A3）；IronWallet MCP 服务器被植入窃密代码已回滚（A4）。

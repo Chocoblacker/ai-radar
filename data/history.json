@@ -1,149 +1,5 @@
 [
  {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A1",
-  "link": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-  "title": "Claude Duet 对 Team 版默认开启，管理员不操作即自动启用"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A2",
-  "link": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/",
-  "title": "Anthropic 拿出最高 1 亿美元，资助科学家验证 AI 发现的生物学猜想"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A3",
-  "link": "https://www.reuters.com/technology/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-2026-12-17/",
-  "title": "Claude 桌面端上线听写「quick write」与实时语音翻译，语音可直接派活"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A4",
-  "link": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-  "title": "编码 Agent 配置开始可移植：Copilot 云会话同步 dotfiles，OpenCode 2.6 弃 Electron"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A5",
-  "link": "https://tsnmedia.org/si-workforce-hub-labor-department/",
-  "title": "美国劳工部上线 AI 就业追踪 Hub，首份分析称尚无大规模裁员证据"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A6",
-  "link": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/",
-  "title": "Azure 故障复盘：自家安全扫描触发 Host Agent 潜在缺陷，波及 26 项服务"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A7",
-  "link": "https://www.tenablecloud.cn/blog/cve-2026-131524-frequently-asked-questions-about-the-cisco-secure-firewall-asa-and-ftd-vpn-web",
-  "title": "Cisco ASA/FTD VPN 满分漏洞已被利用进 KEV，vCenter 截止日前再现完整利用链"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A8",
-  "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-  "title": "美司法部确认紧急通知系统遭入侵，研究人员称攻击使用 AI 框架 ARTEX"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A9",
-  "link": "https://www.reuters.com/legal/government/newsweek-files-class-action-against-openai-over-ai-training-2026-12-17/",
-  "title": "Newsweek 起诉 OpenAI，成为首家就 AI 训练提起集体诉讼的新闻机构"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A10",
-  "link": "https://aitechnews.digital/story/openai-eyes-retail-investors-in-new-job-posting-ahead-of-expected-ipo-24e2662b400b/",
-  "title": "OpenAI 招专职散户投资者关系负责人，为预期 2027 年 IPO 铺路"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A11",
-  "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-  "title": "AI 视频公司 Higgsfield 传以约 150 亿美元估值做融资延展，四个月估值近三倍"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A12",
-  "link": "https://www.stockwatch.com/News/Item/U-z9898531-U!MU-20261217/U/MU",
-  "title": "美光财报双超指引上限：营收 636.1 亿美元，下季指引 680 亿美元、毛利率约 87%"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A13",
-  "link": "https://pr.tsmc.com/english/news/3364",
-  "title": "台积电宣布得州建 2 纳米厂，总资本开支约 226 亿美元"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-A14",
-  "link": "https://finnhub.io/?q=%22NVDA%22",
-  "title": "芯片股连续第二日大涨：英伟达收涨 11.9% 至 137.95 美元，Anthropic 涨约 4.7%"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-B1",
-  "link": "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/",
-  "title": "美股周四芯片领涨大反弹：纳指涨约 4.1%、标普涨约 3.1%（附昨日收盘订正）"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-B2",
-  "link": "https://live.euronext.com/en/financial-news/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed",
-  "title": "欧央行年内第三次加息 25 个基点，英格兰银行 5–4 意外按兵不动"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-B3",
-  "link": "https://www.dol.gov/ui/data.pdf",
-  "title": "美国初请失业金降至 18.1 万创 57 年低位，Hammack 称 2027 年还需再加息几次"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-B4",
-  "link": "https://tw.tradingview.com/news/gelonghui:c6f94cc2cacdf:0/",
-  "title": "A股、港股 12 月 17 日双双收跌，未跟随美股芯片反弹"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-B5",
-  "link": "https://www.fxstreet.com/cryptocurrencies/news/dead-cat-bounce-or-structural-floor-navigating-bitcoins-42k-rebound-and-the-32k-38k-horizod-202612171147",
-  "title": "比特币反弹站上 4.6 万美元，但现货 ETF 连续五日净流出超 10 亿美元"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-B6",
-  "link": "https://capital-wire.com/en/2026/12/17/brent-settled-higher-tanker-attacks-17-december-2026",
-  "title": "油价再涨约 4% 布伦特结算 89.66 美元，金价反弹 2.67%"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-B7",
-  "link": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
-  "title": "能源融资平台 Crux 完成 1 亿美元 C 轮，押注 AI 数据中心电力建设融资缺口"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-C1",
-  "link": "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/",
-  "title": "Lutnick 作证：已许可向中国售出约 12.7 万颗 H200，Bessent 划线「最高到 H200」"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-C2",
-  "link": "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/",
-  "title": "NDAA 快轨 205–216 第三次失败，商务部预告远程访问与芯片定位两项新规"
- },
- {
-  "date": "2026-12-18",
-  "id": "2026-12-18-C3",
-  "link": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
-  "title": "24 小时内至少 8 艘油轮遭袭，霍尔木兹再有油轮被不明抛射物击中"
- },
- {
   "date": "2026-12-19",
   "id": "2026-12-19-A1",
   "link": "https://openai.com/index/introducing-gpt-live-1-2/",
@@ -1918,5 +1774,155 @@
   "id": "2026-12-31-C3",
   "link": "https://news.cn/politics/20261230/21596ad9b0a0480988c179392e22d441/c.html",
   "title": "中国人工智能法草案官方解读确认框架：6 章 81 条，全文未公开"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A1",
+  "link": "https://www.tikr.com/blog/musk-promised-a-grok-beta-right-after-the-holiday-grok-5-beat-the-year-end-clock-but-the-public-still-waits",
+  "title": "马斯克宣布 Grok 5 开放小范围 beta，性能说法无分数可核"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A2",
+  "link": "https://www.thehindubusinessline.com/info-tech/ai-safety-takes-centre-stage-as-anthropic-microsoft-ceos-call-for-stronger-safeguards/article71875089.ece/amp/",
+  "title": "Anthropic CEO Amodei 称 2027 年安全优先于模型速度，已躲过本周攻击"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A3",
+  "link": "https://river.ai/river-1-base",
+  "title": "River AI 开源 2.66 万亿参数 River-1-Base，称 4 人 60 天训完"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A4",
+  "link": "https://dailyaibrief.com/news/agnes-ai-open-weight-agnes-3-1-pro-flash-models-GMOGWUm0",
+  "title": "Agnes AI 开放权重 Agnes 3.1 Pro/Flash，百万上下文、许可证分开"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A5",
+  "link": "https://orcarouter.ai/blog/xing4-1-flash-285b-ascend-release",
+  "title": "中国电信 Xing4.1-Flash 文档补齐，285B 全程昇腾训练再被核实"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A6",
+  "link": "https://prnewswire.com/news-releases/tencent-cloud-previews-cube-sandbox-1-0--an-open-source-sandbox-platform-for-ai-agents-at-scale-302975794.html",
+  "title": "腾讯云预告 Cube Sandbox 1.0：Agent 沙箱走向生产集群"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A7",
+  "link": "https://aicoder.com/news/news-20261231-openclaw-v2026-12-25-sandbox-protection-delivery-durability",
+  "title": "OpenClaw v2026.12.25 发布，沙箱防覆盖、重启不丢回复"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A8",
+  "link": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/",
+  "title": "Nuxt 4.7 发布：实验性 WebMCP 让网页向浏览器内 Agent 暴露工具"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A9",
+  "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore",
+  "title": "三星账号 SRE 公开多 Agent AIOps：21 亿用户系统只到人工批准执行"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A10",
+  "link": "https://businessinsider.com/tech-job-openings-rose-2026-gains-software-ai-panic-2026-12",
+  "title": "2026 年科技岗位空缺涨 19% 至逾 29.7 万个，软件岗仍涨 4%"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A11",
+  "link": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
+  "title": "Xcel Energy 与未具名 hyperscaler 签 20 年供电协议，增量投资约 80 亿美元"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A12",
+  "link": "https://www.mt.co.kr/en/industry/2026/12/31/2026123114484215684",
+  "title": "三星 Q4 营业利润一致预期约 126.5 万亿韩元，HBM4E 计划 2027 上半年量产"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A13",
+  "link": "https://trendforce.com/research/download/RP261231CP",
+  "title": "TrendForce：12 月 PC DRAM 合约价大体持平，1Q27 预测下调"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-A14",
+  "link": "https://news.pedaily.cn/202612/573912.shtml",
+  "title": "流形空间完成超 3 亿元 A1 轮，累计融资超 10 亿元、估值超 10 亿美元"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-B1",
+  "link": "https://www.lse.co.uk/news/us-stocks-equities-stumble-towards-their-weakest-year-since-2022-as-ai-worries-rate-hikes-weigh-nfm9tcl3ulce8p8.html",
+  "title": "美股收官日三大指数齐跌逾 1%，2026 年涨幅为 2022 年以来最小"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-B2",
+  "link": "https://english.www.gov.cn/archive/statistics/202612/31/content_WS6b360818c6d00ca5f9a0f2cd.html",
+  "title": "中国 12 月制造业 PMI 微升至 49.5，连续第三个月收缩"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-B3",
+  "link": "https://www.businessday.co.za:443/markets/2026-12-31-china-hong-kong-stocks-log-losses-for-2026-becoming-global-outliers/",
+  "title": "A股港股收官日小涨、全年双位数下跌成全球异类"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-B4",
+  "link": "https://wtbx.com/2026/12/31/european-stocks-muted-in-year-end-trade-set-for-yearly-gain/",
+  "title": "欧洲股市全年涨 11.9% 跑赢标普，连续第二年跑赢美股"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-B5",
+  "link": "https://dol.gov/ui/data.pdf",
+  "title": "美国初请失业金升至 18.8 万，仍在 1969 年以来低位附近"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-B6",
+  "link": "https://www.lse.co.uk/news/us-stocks-equities-stumble-towards-their-weakest-year-since-2022-as-ai-worries-rate-hikes-weigh-nfm9tcl3ulce8p8.html",
+  "title": "10 年期美债收益率冲上 5.2%，或创 2001 年以来最高年末水平"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-B7",
+  "link": "https://www.reuters.com/business/energy/oil-top-gainer-among-commodities-2026-precious-metals-take-beating-2026-12-31/",
+  "title": "油价收官日跳涨约 6%、全年大涨四成，黄金全年创 2013 年以来最大跌幅"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-B8",
+  "link": "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/",
+  "title": "比特币年末反弹至约 5.1 万美元，全年仍跌 42%、ETF 首现年度净流出"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-C1",
+  "link": "https://mt.co.kr/en/industry/2026/12/31/2026123118030774978",
+  "title": "S.6088 成法日口径落到 1 月 2 日，韩厂在华年度许可到期未续"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-C2",
+  "link": "https://finance.sina.cn/2026-12-31/detail-inkfzure0851335.d.html?cid=76729&node_id=76729&vt=4",
+  "title": "中国公布 2027 年度两用物项进出口许可证管理目录，1 月 1 日实施"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "2027-01-01-C3",
+  "link": "https://newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
+  "title": "美国多州 AI 法 1 月 1 日生效：纽约 RAISE、伊利诺伊前沿模型安全等"
  }
 ]
